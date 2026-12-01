@@ -1,879 +1,385 @@
-### Son Güncelleme: 30.11.2026 05:04
+### Son Güncelleme: 01.12.2026 12:07
 
-### Toplam Eklenti: `368`
+### Repo Kısa Kodu: `yok`
 
-> 🚀 **Bugünkü Güncelleme Özeti (30.11.2026)**
->
-> * 🆕 **Yeni Eklenenler:**
-  * **MoOnCrOwN DePo:** `GolgeTV`, `PowerSinema`
->
-> * 🔴 **Güncellenenler:**
-  * **F0Rextasy:** `DDiziBox`, `DiziCehennemi`, `TrDiziIzle`
-  * **GitLatte:** `powerboard Sinema - Latte`
-  * **aytzey:** `CizgiMax`, `DiziAsia`, `Dizigecesi`, `FilmModu`, `HDFilmizle`, `InatBox`, `OnePaceTr`, `RecTV`, `SeiCode`, `UgurFilm`, `WebDramaTurkey`
-  * **blackhope01:** `DiziBal`, `DiziLife`, `DiziMom`, `DramaDizilerim`, `FilmEkseni`, `FilmMakinesi`, `JetFilmizle`, `SezonlukDizi`, `Webteizle`
-  * **ctnkyaumt:** `Filmmirasım`
-  * **feroxx:** `CanliTV`, `TLCtr`
-  * **lepotane:** `AnimeciX`, `Anizm`, `AsyaAnimeleri`, `AsyaWatch`, `Atv`, `BelgeselX`, `BirAsyaDizi`, `DDizi`, `DMax`, `DiziBox`, `DiziGom`, `DiziKorea`, `DiziPal`, `DiziPod`, `DiziYou`, `Dizilla`, `FilmIzyon`, `FullHDFilmizlesene`, `HDFilmCehennemi`, `HDFilmDelisi`, `HdFilmCehennemi2`, `KanalD`, `KultFilmler`, `LoveFilm`, `RareFilmm`, `SelcukFlix`, `SetFilmIzle`, `Showtv`, `Sinezy`, `Startv`, `Tv8`, `TvDiziler`, `UltraFilmizle`, `Watch2Movies`, `WebdramaTurkey2`, `YabanciDizi`, `YesilCamTv`
-  * **patr0nq:** `DiziPalOriginal`, `FullHDFilm`, `KoreanTurk`, `SinemaCX`, `Sinewix`, `TRanimaci`, `TRasyalog`
-
-### 📊 Son 15 Günlük Durum Özeti
-🆕 Yeni Eklentiler: 2 &nbsp;|&nbsp; 🔴 Güncellenenler: 179
+### Toplam Eklenti Sayısı: `368` 
 
 ---
+
 ### Depo Sahibi:
-[<img src='https://st5.depositphotos.com/1041725/67731/v/380/depositphotos_677319750-stock-illustration-ararat-mountain-illustration-vector-white.jpg' width='48' style='border-radius:50%;'>](https://github.com/mooncrown04)  
+[<img src='https://st5.depositphotos.com/1041725/67731/v/380/depositphotos_677319750-stock-illustration-ararat-mountain-illustration-vector-white.jpg' width='48' height='48' style='border-radius:50%;'>](https://github.com/mooncrown04)  
 **[MoOnCrOwN](https://github.com/mooncrown04)**
-
 ---
+
 ## 📦 Eklenti Listesi
 
-*Aşağıdaki gruplara tıklayarak eklentileri listeleyebilirsiniz:*
-
-<details>
-<summary>🌐 <b>TÜM EKLENTİLER (HEPSİ)</b> (368 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **0 WioSinema** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3" width="30" style="border-radius:4px;"> | **0 WioSpor** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/providers/turkishcinestream.png" width="30" style="border-radius:4px;"> | **1 TurkishCineStream** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **1 v10 Spor** | 04.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/2dir2-spor-gothic.png" width="30" style="border-radius:4px;"> | **2dir2 Spor** | 29.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **4KFilmIzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png" width="30" style="border-radius:4px;"> | **AileTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png" width="30" style="border-radius:4px;"> | **AltiYuzAltmisAltiFilmIzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AniArsiv** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=animeav1.com" width="30" style="border-radius:4px;"> | **AnimeAV** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="mx"> |
-| <img src="https://anm.cx/favicon.ico" width="30" style="border-radius:4px;"> | **AnimeciX** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Animejara** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Animeler** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://play-lh.googleusercontent.com/BIE1R3FVOpIoCPxkx3Erfuw5sVc5wVIbeHAcRuTUGesuvc1S1Cr6KYumGVbn7xABuLc=w240-h480" width="30" style="border-radius:4px;"> | **Animely** | 24.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AnimeTR** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeworld.ac&size=128" width="30" style="border-radius:4px;"> | **AnimeWorld** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="it"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeyt.cc&size=128" width="30" style="border-radius:4px;"> | **AnimeYTX** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="mx"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animpow.com/&size=128" width="30" style="border-radius:4px;"> | **AnimPow** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=anizium.co" width="30" style="border-radius:4px;"> | **Anizium** | 27.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s" width="30" style="border-radius:4px;"> | **Anizm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://anizm.com.tr/images/logo_128x128.png" width="30" style="border-radius:4px;"> | **AnizmProvider** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png" width="30" style="border-radius:4px;"> | **ArdaSpor** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png" width="30" style="border-radius:4px;"> | **AsidbDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AslanTV.png" width="30" style="border-radius:4px;"> | **AslanTV** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaAnimeleri** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaBox** | 14.11.2026 | ⚪ | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Asyadizileriizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaFanatikleri** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://asyafanatiklerim.com/wp-content/uploads/2018/08/md_5aaeb1de75bea.png" width="30" style="border-radius:4px;"> | **AsyaFanatiklerim** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://asyafilmizle.com/favicon.ico" width="30" style="border-radius:4px;"> | **AsyaFilmIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaFilmIzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaLog** | 20.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaMax** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaWatch** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AtomSpor** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Atv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballReplays.png" width="30" style="border-radius:4px;"> | **BasketballReplays** | 18.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballVideo.png" width="30" style="border-radius:4px;"> | **BasketballVideo** | 11.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **BelgeselX** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BetmatikTV.png" width="30" style="border-radius:4px;"> | **BetmatikTV** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BeyazElma.png" width="30" style="border-radius:4px;"> | **BeyazElma** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BiCaps** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://bingebang.st/icon-512.png" width="30" style="border-radius:4px;"> | **BingeBang** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.birasyadizi.com/&size=16" width="30" style="border-radius:4px;"> | **BirAsyaDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BirdirbirIPTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BronzeCloudSports** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.buzfilmizle3.com/favicon.ico" width="30" style="border-radius:4px;"> | **BuzFilmizle3** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CanliDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CanliTV** | 30.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://cinecat.eu/android-chrome-192x192.png?v=3" width="30" style="border-radius:4px;"> | **CineCat** | 19.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| <img src="https://www.google.com/s2/favicons?domain=simkl.com&sz=128" width="30" style="border-radius:4px;"> | **CineSimkl** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png" width="30" style="border-radius:4px;"> | **CineStream** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CineTmdb** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128" width="30" style="border-radius:4px;"> | **CizgiDiziNet** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128" width="30" style="border-radius:4px;"> | **CizgiFilmIzleInfo** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128" width="30" style="border-radius:4px;"> | **CizgiFilmTv** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online" width="30" style="border-radius:4px;"> | **CizgiMax** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128" width="30" style="border-radius:4px;"> | **CizgiPortal** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CizgiSite** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CizgiVeDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png" width="30" style="border-radius:4px;"> | **ClipBox** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://img.icons8.com/color/512/cloud-sync.png" width="30" style="border-radius:4px;"> | **Cloud-Sync** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseDisneyPlus** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseHotstar** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseNetflix** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVersePrimeVideo** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Crex.png" width="30" style="border-radius:4px;"> | **Crex** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **CricifyProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **CS3MProvider** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DaddyLive.jpg" width="30" style="border-radius:4px;"> | **DaddyLive** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.ddizi.im/favicon.ico" width="30" style="border-radius:4px;"> | **DDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128" width="30" style="border-radius:4px;"> | **DDiziAlternatif** | 06.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DDiziBox** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DDizimag** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Deokwave** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/providers/Dexter.png" width="30" style="border-radius:4px;"> | **Dexter** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziAbi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=diziasia.com" width="30" style="border-radius:4px;"> | **DiziAsia** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.diziasya.com&size=32" width="30" style="border-radius:4px;"> | **DiziAsya** | 04.10.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizibaba** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=dizibal.org&sz=128" width="30" style="border-radius:4px;"> | **DiziBal** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=dizibol.org&sz=128" width="30" style="border-radius:4px;"> | **DiziBol** | 28.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziBox** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128" width="30" style="border-radius:4px;"> | **DiziBoxAlternatif** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziboxIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziBoxTv** | 27.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziCaN** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dizicehennemi.live/favicon.ico" width="30" style="border-radius:4px;"> | **DiziCehennemi** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.dizidad.com/favicon.ico" width="30" style="border-radius:4px;"> | **DiziDad** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziFilmIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizifilm.org/dizi/breaking-bad/sezon-1/bolum-2&size=128" width="30" style="border-radius:4px;"> | **DiziFilmORG** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizifon** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizigecesi.com/tr&size=128" width="30" style="border-radius:4px;"> | **Dizigecesi** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziGom** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Diziizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziKorea** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizikorea3** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziKutusu** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizilab** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziLife** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizilla** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziMag** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizimanya** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziModu** | 24.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziMom** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPal** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPal2** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png" width="30" style="border-radius:4px;"> | **DiziPalHub** | 06.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPalOriginal** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128" width="30" style="border-radius:4px;"> | **DiziPalOrijinal** | 23.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPod** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizirella** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://diziroll.club/favicon.ico" width="30" style="border-radius:4px;"> | **DiziRoll** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziSol** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizist** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://diziwatch.org/favicon.ico" width="30" style="border-radius:4px;"> | **DiziWatch** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziYo** | 23.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png" width="30" style="border-radius:4px;"> | **DiziYou** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DMax** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png" width="30" style="border-radius:4px;"> | **DmaxDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128" width="30" style="border-radius:4px;"> | **DocumentaryArea** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DomatesTV.webp" width="30" style="border-radius:4px;"> | **DomatesTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DominoTV.png" width="30" style="border-radius:4px;"> | **DominoTV** | 06.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png" width="30" style="border-radius:4px;"> | **Donkey** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png" width="30" style="border-radius:4px;"> | **DramaBox** | 18.11.2026 | 🔴 | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DramaDizilerim** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dramadunyam.org/favicon.ico" width="30" style="border-radius:4px;"> | **DramaDunyam** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png" width="30" style="border-radius:4px;"> | **DramaFlix** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dramavakti.com/favicon.ico" width="30" style="border-radius:4px;"> | **DramaVakti** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png" width="30" style="border-radius:4px;"> | **EloDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="30" style="border-radius:4px;"> | **EnglishW** | 18.10.2026 | ⚪ | `ctnkyaumt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://filmbip.com/uploads/favicon/original/favicon.webp" width="30" style="border-radius:4px;"> | **FilmBip** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmburada.com/favicon.ico" width="30" style="border-radius:4px;"> | **FilmBurada** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmciBaba** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmDozu** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmEkseni** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Filmgecesi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmHane** | 23.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmiFullizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://hdfilmizle.biz/og-cover.jpg" width="30" style="border-radius:4px;"> | **Filmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmizlehell.net/favicon.ico" width="30" style="border-radius:4px;"> | **FilmizleHell** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmizyon.com/&size=64" width="30" style="border-radius:4px;"> | **FilmIzyon** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128" width="30" style="border-radius:4px;"> | **FilmIzzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Filmİzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmKovasi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmMakinesi** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmmirasim.ktb.gov.tr/favicon-r.png" width="30" style="border-radius:4px;"> | **Filmmirasım** | 30.11.2026 | 🔴 | `ctnkyaumt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128" width="30" style="border-radius:4px;"> | **FilmModu** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmzal.me/&size=128" width="30" style="border-radius:4px;"> | **Filmzal** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="az"> |
-| — | **FlickReels** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128" width="30" style="border-radius:4px;"> | **FlixNetwork** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/footballreplay.png" width="30" style="border-radius:4px;"> | **FootballReplay** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png" width="30" style="border-radius:4px;"> | **FreeDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDFilm** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.fullhdfilmizlesene.now/favicon.ico" width="30" style="border-radius:4px;"> | **FullHDFilmizlesene** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDFilmİzlede** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDIzle** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.giniko.com/images/favicon.ico" width="30" style="border-radius:4px;"> | **GinikoCanli** | 22.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **GolgeTV** | 30.11.2026 | 🆕 | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png" width="30" style="border-radius:4px;"> | **GreatDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl" width="30" style="border-radius:4px;"> | **HDFilmCehennemi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HdFilmCehennemi2** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmCehennemiAlternatif** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmdelisi.one" width="30" style="border-radius:4px;"> | **HDFilmDelisi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmDiziIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmizle.life/rally-caps/&size=128" width="30" style="border-radius:4px;"> | **HDFilmizle** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmizleBest** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128" width="30" style="border-radius:4px;"> | **HDFilmIzleInk** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128" width="30" style="border-radius:4px;"> | **HDFilmIzleVip** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmSitesi** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://hdkore1.com/storage/logos/image/darkhdkorelogo_698f2cdb704b8.png.perf2-logo.webp" width="30" style="border-radius:4px;"> | **Hdkore** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Hesgoal.png" width="30" style="border-radius:4px;"> | **Hesgoal** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png" width="30" style="border-radius:4px;"> | **HiDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png" width="30" style="border-radius:4px;"> | **HintFilmIzle** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/assets/hintfilmizle.png" width="30" style="border-radius:4px;"> | **HintFilmİzle** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IkiDirIkiSpor** | 29.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="30" style="border-radius:4px;"> | **InatBox** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="30" style="border-radius:4px;"> | **InatBoxBC** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **InatTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **InternetArchive** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/InterSporTV.png" width="30" style="border-radius:4px;"> | **InterSporTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **iptvSevenler** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Izle7** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IzleAI** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IzleFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128" width="30" style="border-radius:4px;"> | **IzleOyna** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.jestyayin970.com/logo.png" width="30" style="border-radius:4px;"> | **JestYayin** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **JetFilmizle** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KacakSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KanalD** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/kick.png" width="30" style="border-radius:4px;"> | **KICK Türkiye - Latte** | 17.09.2026 | ⚪ | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://kick.com&size=48" width="30" style="border-radius:4px;"> | **KickTR** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/koalatv.png" width="30" style="border-radius:4px;"> | **KoalaTV** | 19.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/providers/KoolTV.png" width="30" style="border-radius:4px;"> | **Kool TV** | 29.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KoreanTurk** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://kralfilmizle.net/wp-content/uploads/2026/11/cropped-kralinyerilogo-1-32x32.webp" width="30" style="border-radius:4px;"> | **KralFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png" width="30" style="border-radius:4px;"> | **KralSporHD** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorplus.png" width="30" style="border-radius:4px;"> | **KraptorPlus** | 17.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=kultfilmler.net" width="30" style="border-radius:4px;"> | **KultFilmler** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **LeoTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://liderfilmizle.vip/favicon.ico" width="30" style="border-radius:4px;"> | **LiderFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128" width="30" style="border-radius:4px;"> | **LiderFilmIzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png" width="30" style="border-radius:4px;"> | **LightFlix** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/LiveXTV.png" width="30" style="border-radius:4px;"> | **LiveXTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **LivXowProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png" width="30" style="border-radius:4px;"> | **LoveDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **LoveFilm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MacKeyfi.png" width="30" style="border-radius:4px;"> | **MacKeyfi** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg" width="30" style="border-radius:4px;"> | **MahsunSports** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png" width="30" style="border-radius:4px;"> | **Mapple** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png" width="30" style="border-radius:4px;"> | **McDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/icon.png" width="30" style="border-radius:4px;"> | **MegaWio** | 26.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MicroDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://minidiziizle.com/wp-content/uploads/2026/07/minidiziizle-1.png" width="30" style="border-radius:4px;"> | **MiniDiziIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinikaCocuk** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinikaGO** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinuteDrama** | 04.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/mirrorverseicon.png" width="30" style="border-radius:4px;"> | **MirrorVerse** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MoreShort** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **MovieBoxProvider** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Live** | 22.10.2026 | ⚪ | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Naughty** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Plus** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png" width="30" style="border-radius:4px;"> | **MtDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png" width="30" style="border-radius:4px;"> | **MuseDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png" width="30" style="border-radius:4px;"> | **MyDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="30" style="border-radius:4px;"> | **NebulaSports** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **NetFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://netfree2.cc/mobile/img/nf2/icon_x192.png" width="30" style="border-radius:4px;"> | **NetflixMirror** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/in.png" width="20" alt="hi"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/NetShort.png" width="30" style="border-radius:4px;"> | **NetShort** | 20.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png" width="30" style="border-radius:4px;"> | **NetVGold** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png" width="30" style="border-radius:4px;"> | **NewTVLive** | 19.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **NowTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Ntvs.png" width="30" style="border-radius:4px;"> | **Ntvs** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png" width="30" style="border-radius:4px;"> | **OiDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.onepacetr.net/&size=128" width="30" style="border-radius:4px;"> | **OnePaceTr** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **OnlineDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://onlinefilmizle.net/favicon.ico" width="30" style="border-radius:4px;"> | **OnlineFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **OpenAnime** | 23.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **P720pizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png" width="30" style="border-radius:4px;"> | **PapazSports** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png" width="30" style="border-radius:4px;"> | **PatronHD** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **PlayZTVProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_party.png" width="30" style="border-radius:4px;"> | **plt-party** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon.png" width="30" style="border-radius:4px;"> | **plt-stream** | 21.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_tv.png" width="30" style="border-radius:4px;"> | **plt-tv** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powerdizi.png" width="30" style="border-radius:4px;"> | **powerboard Dizi - Latte** | 17.09.2026 | ⚪ | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powersinema.png" width="30" style="border-radius:4px;"> | **powerboard Sinema - Latte** | 30.11.2026 | 🔴 | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **PowerSinema** | 30.11.2026 | 🆕 | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Puhu** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **PuhuTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/racereplay.png" width="30" style="border-radius:4px;"> | **RaceReplay** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=rarefilmm.com" width="30" style="border-radius:4px;"> | **RareFilmm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rectvapk.cc&size=128" width="30" style="border-radius:4px;"> | **RecTV** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp" width="30" style="border-radius:4px;"> | **RecTVBC** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **RoketDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://seicode.net/favicon.png" width="30" style="border-radius:4px;"> | **SeiCode** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SelcukFlix** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png" width="30" style="border-radius:4px;"> | **SelcukSports** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SetFilm** | 25.10.2026 | ⚪ | `manitux-app` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SetFilmIzle** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png" width="30" style="border-radius:4px;"> | **SevenReels** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **SeyirTURK** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SezonlukDizi** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://shortizle.com/pwa/shortizle-apple-180.png" width="30" style="border-radius:4px;"> | **Shortizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **ShortMax** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png" width="30" style="border-radius:4px;"> | **ShortsWave** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **ShotShort** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Showtv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128" width="30" style="border-radius:4px;"> | **Sinefy** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SinemaCX** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128" width="30" style="border-radius:4px;"> | **SinemaGG** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://sinemaizle.org/favicon.ico" width="30" style="border-radius:4px;"> | **SinemaIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Sinemakolik** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png" width="30" style="border-radius:4px;"> | **SinemaTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="az"> |
-| — | **Sinemetrik** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX" width="30" style="border-radius:4px;"> | **Sinewix** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=sinezy.to" width="30" style="border-radius:4px;"> | **Sinezy** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SonAnime** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **SportzxProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png" width="30" style="border-radius:4px;"> | **StardustTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Startv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/stbtv.png" width="30" style="border-radius:4px;"> | **StbTV** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/StreamEast.png" width="30" style="border-radius:4px;"> | **StreamEast** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Streamed.png" width="30" style="border-radius:4px;"> | **Streamed** | 20.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **StreamImdb** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://i.imgur.com/LBfX2k3.png" width="30" style="border-radius:4px;"> | **Supercartoons** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **SuperFilmGeldi** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SyncPlugin** | 29.11.2026 | 🔴 | `CakesTwix` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="uk"> |
-| — | **Tafdi** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png" width="30" style="border-radius:4px;"> | **Taraftarium24** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="30" style="border-radius:4px;"> | **TestDrama** | 11.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TLC** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TLCtr** | 30.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TmdbProvider** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TorrentFilm** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Toruko** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://play-lh.googleusercontent.com/eUBvwF8qxYbAB-teSb1o3PSvKDUbjQzJO5xuqAiXzncQo55_Gp9aByEaJ79a1lDS6zecy-SvzOLSK-UIRmcTYQ=s320" width="30" style="border-radius:4px;"> | **trakt-sync** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRanimaci** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tranimeizle.io/&size=128" width="30" style="border-radius:4px;"> | **TrAnimeIzle** | 16.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRasyalog** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TrDiziIzle** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png" width="30" style="border-radius:4px;"> | **TRGoals** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRT1** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png" width="30" style="border-radius:4px;"> | **TryDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkAnime** | 24.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkAnimeTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://turkcecizgifilmarsivi.online/images/pwa/icon-192.png" width="30" style="border-radius:4px;"> | **TurkceCizgiFilmArsivi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkceDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://i.imgur.com/Cff8v6J.png" width="30" style="border-radius:4px;"> | **Turkdizileri** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkishCineStream** | 29.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="30" style="border-radius:4px;"> | **TurkishW** | 18.10.2026 | ⚪ | `ctnkyaumt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSCanliTV** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSinema** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/support-qr.png" width="30" style="border-radius:4px;"> | **TurkSinemaDestek** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **TurkSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSporDestek** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TV2** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Tv8** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TvDiziler** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Twitch** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **UgurFilm** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ufilmizle.com/&size=128" width="30" style="border-radius:4px;"> | **UltraFilmizle** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **v10 Spor** | 19.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Vavoo** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **vavooSpor** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **VegolTV** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png" width="30" style="border-radius:4px;"> | **Velarium** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **VenusFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png" width="30" style="border-radius:4px;"> | **VibeShort** | 03.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Vidmody** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp" width="30" style="border-radius:4px;"> | **VionTV** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VivoXSpor.png" width="30" style="border-radius:4px;"> | **VivoXSpor** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VionTV.webp" width="30" style="border-radius:4px;"> | **VİONTV** | 24.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Warflix** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **Watch2Movies** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webdramaturkey.org/&size=40" width="30" style="border-radius:4px;"> | **WebDramaTurkey** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WebdramaTurkey2** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WebFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Weboo** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Webteizle** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WFilmIzle** | 24.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WFilmİzle** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioAsya** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioCinema** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioIPTVPanels** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WiojeltSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WiojeltSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="30" style="border-radius:4px;"> | **WioPollTest** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioShort** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioSinema** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png" width="30" style="border-radius:4px;"> | **WioSpor** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="30" style="border-radius:4px;"> | **WioSync** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YabanciDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yenikaynak.com/&size=16" width="30" style="border-radius:4px;"> | **YeniKaynak** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerelDiziler** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerelProgramlar** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerliDiziler** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr" width="30" style="border-radius:4px;"> | **YesilCamTv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to" width="30" style="border-radius:4px;"> | **YoTurkish** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png" width="30" style="border-radius:4px;"> | **Youku** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="zh"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128" width="30" style="border-radius:4px;"> | **Youtube** | 27.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.youtube.com/s/desktop/f506bd45/img/favicon_144x144.png" width="30" style="border-radius:4px;"> | **YouTubeDiziFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YTPatron** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://en.yts-official.mx&size=128" width="30" style="border-radius:4px;"> | **YTS** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ZbahisTV.png" width="30" style="border-radius:4px;"> | **ZbahisTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://zdizi.com/favicon.ico" width="30" style="border-radius:4px;"> | **Zdizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.zipfilmizle.org/favicon.ico" width="30" style="border-radius:4px;"> | **ZipFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>CakesTwix</b> (1 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **SyncPlugin** | 29.11.2026 | 🔴 | `CakesTwix` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="uk"> |
-
-</details>
-
-<details>
-<summary>📂 <b>F0Rextasy</b> (87 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **AniArsiv** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Animeler** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AnimeTR** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaBox** | 14.11.2026 | ⚪ | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Asyadizileriizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaFanatikleri** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://asyafilmizle.com/favicon.ico" width="30" style="border-radius:4px;"> | **AsyaFilmIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaLog** | 20.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaMax** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BiCaps** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.buzfilmizle3.com/favicon.ico" width="30" style="border-radius:4px;"> | **BuzFilmizle3** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CanliDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CizgiSite** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CizgiVeDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DDiziBox** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DDizimag** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Deokwave** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziAbi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizibaba** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziboxIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziBoxTv** | 27.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziCaN** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dizicehennemi.live/favicon.ico" width="30" style="border-radius:4px;"> | **DiziCehennemi** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.dizidad.com/favicon.ico" width="30" style="border-radius:4px;"> | **DiziDad** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziFilmIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizifon** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Diziizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizikorea3** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziKutusu** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizilab** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizimanya** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziModu** | 24.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizirella** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://diziroll.club/favicon.ico" width="30" style="border-radius:4px;"> | **DiziRoll** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziSol** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizist** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://diziwatch.org/favicon.ico" width="30" style="border-radius:4px;"> | **DiziWatch** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dramadunyam.org/favicon.ico" width="30" style="border-radius:4px;"> | **DramaDunyam** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://dramavakti.com/favicon.ico" width="30" style="border-radius:4px;"> | **DramaVakti** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmburada.com/favicon.ico" width="30" style="border-radius:4px;"> | **FilmBurada** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmciBaba** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmDozu** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Filmgecesi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmiFullizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://hdfilmizle.biz/og-cover.jpg" width="30" style="border-radius:4px;"> | **Filmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmizlehell.net/favicon.ico" width="30" style="border-radius:4px;"> | **FilmizleHell** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmKovasi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmDiziIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmizleBest** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://hdkore1.com/storage/logos/image/darkhdkorelogo_698f2cdb704b8.png.perf2-logo.webp" width="30" style="border-radius:4px;"> | **Hdkore** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **InatTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Izle7** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IzleFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://kralfilmizle.net/wp-content/uploads/2026/11/cropped-kralinyerilogo-1-32x32.webp" width="30" style="border-radius:4px;"> | **KralFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://liderfilmizle.vip/favicon.ico" width="30" style="border-radius:4px;"> | **LiderFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://minidiziizle.com/wp-content/uploads/2026/07/minidiziizle-1.png" width="30" style="border-radius:4px;"> | **MiniDiziIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinikaCocuk** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinikaGO** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **NetFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **NowTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **OnlineDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://onlinefilmizle.net/favicon.ico" width="30" style="border-radius:4px;"> | **OnlineFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **P720pizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **PuhuTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **RoketDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://shortizle.com/pwa/shortizle-apple-180.png" width="30" style="border-radius:4px;"> | **Shortizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://sinemaizle.org/favicon.ico" width="30" style="border-radius:4px;"> | **SinemaIzle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Sinemakolik** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Sinemetrik** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SonAnime** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **StreamImdb** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Toruko** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TrDiziIzle** | 30.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRT1** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkAnimeTV** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://turkcecizgifilmarsivi.online/images/pwa/icon-192.png" width="30" style="border-radius:4px;"> | **TurkceCizgiFilmArsivi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkceDizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TV2** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **VenusFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WebFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Weboo** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WFilmIzle** | 24.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerliDiziler** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.youtube.com/s/desktop/f506bd45/img/favicon_144x144.png" width="30" style="border-radius:4px;"> | **YouTubeDiziFilm** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://zdizi.com/favicon.ico" width="30" style="border-radius:4px;"> | **Zdizi** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.zipfilmizle.org/favicon.ico" width="30" style="border-radius:4px;"> | **ZipFilmizle** | 29.11.2026 | 🔴 | `F0Rextasy` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>GitLatte</b> (3 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/kick.png" width="30" style="border-radius:4px;"> | **KICK Türkiye - Latte** | 17.09.2026 | ⚪ | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powerdizi.png" width="30" style="border-radius:4px;"> | **powerboard Dizi - Latte** | 17.09.2026 | ⚪ | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powersinema.png" width="30" style="border-radius:4px;"> | **powerboard Sinema - Latte** | 30.11.2026 | 🔴 | `GitLatte` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>MoOnCrOwN DePo</b> (33 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **4KFilmIzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Animejara** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaFilmIzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BronzeCloudSports** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CineTmdb** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **CS3MProvider** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziMag** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Filmİzlesene** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDFilmİzlede** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDIzle** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **GolgeTV** | 30.11.2026 | 🆕 | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmCehennemiAlternatif** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HDFilmSitesi** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IkiDirIkiSpor** | 29.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **InternetArchive** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **iptvSevenler** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **IzleAI** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **PowerSinema** | 30.11.2026 | 🆕 | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Puhu** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Tafdi** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TmdbProvider** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TorrentFilm** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkishCineStream** | 29.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSCanliTV** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSinema** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkSporDestek** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Twitch** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Vavoo** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **vavooSpor** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Vidmody** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **WFilmİzle** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerelDiziler** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YerelProgramlar** | 27.09.2026 | ⚪ | `MoOnCrOwN DePo` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>Wiojelt</b> (129 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **0 WioSinema** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3" width="30" style="border-radius:4px;"> | **0 WioSpor** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/providers/turkishcinestream.png" width="30" style="border-radius:4px;"> | **1 TurkishCineStream** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **1 v10 Spor** | 04.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/2dir2-spor-gothic.png" width="30" style="border-radius:4px;"> | **2dir2 Spor** | 29.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png" width="30" style="border-radius:4px;"> | **AileTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png" width="30" style="border-radius:4px;"> | **AltiYuzAltmisAltiFilmIzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://anizm.com.tr/images/logo_128x128.png" width="30" style="border-radius:4px;"> | **AnizmProvider** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png" width="30" style="border-radius:4px;"> | **ArdaSpor** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png" width="30" style="border-radius:4px;"> | **AsidbDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AslanTV.png" width="30" style="border-radius:4px;"> | **AslanTV** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AtomSpor** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballReplays.png" width="30" style="border-radius:4px;"> | **BasketballReplays** | 18.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballVideo.png" width="30" style="border-radius:4px;"> | **BasketballVideo** | 11.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BetmatikTV.png" width="30" style="border-radius:4px;"> | **BetmatikTV** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BeyazElma.png" width="30" style="border-radius:4px;"> | **BeyazElma** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://bingebang.st/icon-512.png" width="30" style="border-radius:4px;"> | **BingeBang** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| — | **BirdirbirIPTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://cinecat.eu/android-chrome-192x192.png?v=3" width="30" style="border-radius:4px;"> | **CineCat** | 19.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| <img src="https://www.google.com/s2/favicons?domain=simkl.com&sz=128" width="30" style="border-radius:4px;"> | **CineSimkl** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png" width="30" style="border-radius:4px;"> | **CineStream** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128" width="30" style="border-radius:4px;"> | **CizgiDiziNet** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128" width="30" style="border-radius:4px;"> | **CizgiFilmIzleInfo** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128" width="30" style="border-radius:4px;"> | **CizgiFilmTv** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128" width="30" style="border-radius:4px;"> | **CizgiPortal** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png" width="30" style="border-radius:4px;"> | **ClipBox** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseDisneyPlus** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseHotstar** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVerseNetflix** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **CNCVersePrimeVideo** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Crex.png" width="30" style="border-radius:4px;"> | **Crex** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **CricifyProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DaddyLive.jpg" width="30" style="border-radius:4px;"> | **DaddyLive** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128" width="30" style="border-radius:4px;"> | **DDiziAlternatif** | 06.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/providers/Dexter.png" width="30" style="border-radius:4px;"> | **Dexter** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128" width="30" style="border-radius:4px;"> | **DiziBoxAlternatif** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png" width="30" style="border-radius:4px;"> | **DiziPalHub** | 06.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png" width="30" style="border-radius:4px;"> | **DmaxDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DomatesTV.webp" width="30" style="border-radius:4px;"> | **DomatesTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DominoTV.png" width="30" style="border-radius:4px;"> | **DominoTV** | 06.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png" width="30" style="border-radius:4px;"> | **Donkey** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png" width="30" style="border-radius:4px;"> | **DramaBox** | 18.11.2026 | 🔴 | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png" width="30" style="border-radius:4px;"> | **DramaFlix** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png" width="30" style="border-radius:4px;"> | **EloDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128" width="30" style="border-radius:4px;"> | **FilmIzzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FlickReels** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128" width="30" style="border-radius:4px;"> | **FlixNetwork** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/footballreplay.png" width="30" style="border-radius:4px;"> | **FootballReplay** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png" width="30" style="border-radius:4px;"> | **FreeDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png" width="30" style="border-radius:4px;"> | **GreatDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128" width="30" style="border-radius:4px;"> | **HDFilmIzleInk** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128" width="30" style="border-radius:4px;"> | **HDFilmIzleVip** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Hesgoal.png" width="30" style="border-radius:4px;"> | **Hesgoal** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png" width="30" style="border-radius:4px;"> | **HiDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png" width="30" style="border-radius:4px;"> | **HintFilmIzle** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/assets/hintfilmizle.png" width="30" style="border-radius:4px;"> | **HintFilmİzle** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/InterSporTV.png" width="30" style="border-radius:4px;"> | **InterSporTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128" width="30" style="border-radius:4px;"> | **IzleOyna** | 27.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.jestyayin970.com/logo.png" width="30" style="border-radius:4px;"> | **JestYayin** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KacakSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/koalatv.png" width="30" style="border-radius:4px;"> | **KoalaTV** | 19.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/providers/KoolTV.png" width="30" style="border-radius:4px;"> | **Kool TV** | 29.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png" width="30" style="border-radius:4px;"> | **KralSporHD** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **LeoTV** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128" width="30" style="border-radius:4px;"> | **LiderFilmIzle** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png" width="30" style="border-radius:4px;"> | **LightFlix** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/LiveXTV.png" width="30" style="border-radius:4px;"> | **LiveXTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **LivXowProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png" width="30" style="border-radius:4px;"> | **LoveDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MacKeyfi.png" width="30" style="border-radius:4px;"> | **MacKeyfi** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg" width="30" style="border-radius:4px;"> | **MahsunSports** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png" width="30" style="border-radius:4px;"> | **Mapple** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="all"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png" width="30" style="border-radius:4px;"> | **McDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/icon.png" width="30" style="border-radius:4px;"> | **MegaWio** | 26.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MicroDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MinuteDrama** | 04.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **MoreShort** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="30" style="border-radius:4px;"> | **MovieBoxProvider** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png" width="30" style="border-radius:4px;"> | **MtDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png" width="30" style="border-radius:4px;"> | **MuseDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png" width="30" style="border-radius:4px;"> | **MyDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="30" style="border-radius:4px;"> | **NebulaSports** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/NetShort.png" width="30" style="border-radius:4px;"> | **NetShort** | 20.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png" width="30" style="border-radius:4px;"> | **NetVGold** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png" width="30" style="border-radius:4px;"> | **NewTVLive** | 19.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Ntvs.png" width="30" style="border-radius:4px;"> | **Ntvs** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png" width="30" style="border-radius:4px;"> | **OiDrama** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png" width="30" style="border-radius:4px;"> | **PapazSports** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png" width="30" style="border-radius:4px;"> | **PatronHD** | 10.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **PlayZTVProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/racereplay.png" width="30" style="border-radius:4px;"> | **RaceReplay** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png" width="30" style="border-radius:4px;"> | **SelcukSports** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png" width="30" style="border-radius:4px;"> | **SevenReels** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **SeyirTURK** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **ShortMax** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png" width="30" style="border-radius:4px;"> | **ShortsWave** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **ShotShort** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128" width="30" style="border-radius:4px;"> | **SinemaGG** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png" width="30" style="border-radius:4px;"> | **SinemaTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="az"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **SportzxProvider** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png" width="30" style="border-radius:4px;"> | **StardustTV** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/stbtv.png" width="30" style="border-radius:4px;"> | **StbTV** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/StreamEast.png" width="30" style="border-radius:4px;"> | **StreamEast** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Streamed.png" width="30" style="border-radius:4px;"> | **Streamed** | 20.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png" width="30" style="border-radius:4px;"> | **Taraftarium24** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="30" style="border-radius:4px;"> | **TestDrama** | 11.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png" width="30" style="border-radius:4px;"> | **TRGoals** | 09.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png" width="30" style="border-radius:4px;"> | **TryDrama** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/support-qr.png" width="30" style="border-radius:4px;"> | **TurkSinemaDestek** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **TurkSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **v10 Spor** | 19.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **VegolTV** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png" width="30" style="border-radius:4px;"> | **Velarium** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png" width="30" style="border-radius:4px;"> | **VibeShort** | 03.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp" width="30" style="border-radius:4px;"> | **VionTV** | 14.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VivoXSpor.png" width="30" style="border-radius:4px;"> | **VivoXSpor** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VionTV.webp" width="30" style="border-radius:4px;"> | **VİONTV** | 24.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Warflix** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioAsya** | 03.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioCinema** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioIPTVPanels** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WiojeltSpor/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WiojeltSpor** | 07.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="30" style="border-radius:4px;"> | **WioPollTest** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioShort** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="30" style="border-radius:4px;"> | **WioSinema** | 22.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png" width="30" style="border-radius:4px;"> | **WioSpor** | 10.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="30" style="border-radius:4px;"> | **WioSync** | 13.10.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png" width="30" style="border-radius:4px;"> | **Youku** | 01.11.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="zh"> |
-| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ZbahisTV.png" width="30" style="border-radius:4px;"> | **ZbahisTV** | 17.09.2026 | ⚪ | `Wiojelt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>aytzey</b> (26 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://play-lh.googleusercontent.com/BIE1R3FVOpIoCPxkx3Erfuw5sVc5wVIbeHAcRuTUGesuvc1S1Cr6KYumGVbn7xABuLc=w240-h480" width="30" style="border-radius:4px;"> | **Animely** | 24.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animpow.com/&size=128" width="30" style="border-radius:4px;"> | **AnimPow** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://asyafanatiklerim.com/wp-content/uploads/2018/08/md_5aaeb1de75bea.png" width="30" style="border-radius:4px;"> | **AsyaFanatiklerim** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online" width="30" style="border-radius:4px;"> | **CizgiMax** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=diziasia.com" width="30" style="border-radius:4px;"> | **DiziAsia** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.diziasya.com&size=32" width="30" style="border-radius:4px;"> | **DiziAsya** | 04.10.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizifilm.org/dizi/breaking-bad/sezon-1/bolum-2&size=128" width="30" style="border-radius:4px;"> | **DiziFilmORG** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizigecesi.com/tr&size=128" width="30" style="border-radius:4px;"> | **Dizigecesi** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128" width="30" style="border-radius:4px;"> | **FilmModu** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmzal.me/&size=128" width="30" style="border-radius:4px;"> | **Filmzal** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="az"> |
-| <img src="https://www.giniko.com/images/favicon.ico" width="30" style="border-radius:4px;"> | **GinikoCanli** | 22.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmizle.life/rally-caps/&size=128" width="30" style="border-radius:4px;"> | **HDFilmizle** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="30" style="border-radius:4px;"> | **InatBox** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://kick.com&size=48" width="30" style="border-radius:4px;"> | **KickTR** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorplus.png" width="30" style="border-radius:4px;"> | **KraptorPlus** | 17.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/mirrorverseicon.png" width="30" style="border-radius:4px;"> | **MirrorVerse** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.onepacetr.net/&size=128" width="30" style="border-radius:4px;"> | **OnePaceTr** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rectvapk.cc&size=128" width="30" style="border-radius:4px;"> | **RecTV** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://seicode.net/favicon.png" width="30" style="border-radius:4px;"> | **SeiCode** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tranimeizle.io/&size=128" width="30" style="border-radius:4px;"> | **TrAnimeIzle** | 16.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://i.imgur.com/Cff8v6J.png" width="30" style="border-radius:4px;"> | **Turkdizileri** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **UgurFilm** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webdramaturkey.org/&size=40" width="30" style="border-radius:4px;"> | **WebDramaTurkey** | 30.11.2026 | 🔴 | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yenikaynak.com/&size=16" width="30" style="border-radius:4px;"> | **YeniKaynak** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128" width="30" style="border-radius:4px;"> | **Youtube** | 27.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://en.yts-official.mx&size=128" width="30" style="border-radius:4px;"> | **YTS** | 18.09.2026 | ⚪ | `aytzey` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>blackhope01</b> (11 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://www.google.com/s2/favicons?domain=dizibal.org&sz=128" width="30" style="border-radius:4px;"> | **DiziBal** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziLife** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziMom** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziYo** | 23.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DramaDizilerim** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmEkseni** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmHane** | 23.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FilmMakinesi** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **JetFilmizle** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SezonlukDizi** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Webteizle** | 30.11.2026 | 🔴 | `blackhope01` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>ctnkyaumt</b> (3 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="30" style="border-radius:4px;"> | **EnglishW** | 18.10.2026 | ⚪ | `ctnkyaumt` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://filmmirasim.ktb.gov.tr/favicon-r.png" width="30" style="border-radius:4px;"> | **Filmmirasım** | 30.11.2026 | 🔴 | `ctnkyaumt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="30" style="border-radius:4px;"> | **TurkishW** | 18.10.2026 | ⚪ | `ctnkyaumt` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>feroxx</b> (3 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **CanliTV** | 30.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TLCtr** | 30.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TurkAnime** | 24.11.2026 | 🔴 | `feroxx` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>lepotane</b> (55 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=animeav1.com" width="30" style="border-radius:4px;"> | **AnimeAV** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="mx"> |
-| <img src="https://anm.cx/favicon.ico" width="30" style="border-radius:4px;"> | **AnimeciX** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeworld.ac&size=128" width="30" style="border-radius:4px;"> | **AnimeWorld** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="it"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeyt.cc&size=128" width="30" style="border-radius:4px;"> | **AnimeYTX** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/un.png" width="20" alt="mx"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=anizium.co" width="30" style="border-radius:4px;"> | **Anizium** | 27.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s" width="30" style="border-radius:4px;"> | **Anizm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaAnimeleri** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **AsyaWatch** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Atv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **BelgeselX** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.birasyadizi.com/&size=16" width="30" style="border-radius:4px;"> | **BirAsyaDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.ddizi.im/favicon.ico" width="30" style="border-radius:4px;"> | **DDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?domain=dizibol.org&sz=128" width="30" style="border-radius:4px;"> | **DiziBol** | 28.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziBox** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziGom** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziKorea** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Dizilla** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPal** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPal2** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128" width="30" style="border-radius:4px;"> | **DiziPalOrijinal** | 23.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DiziPod** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png" width="30" style="border-radius:4px;"> | **DiziYou** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **DMax** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128" width="30" style="border-radius:4px;"> | **DocumentaryArea** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmizyon.com/&size=64" width="30" style="border-radius:4px;"> | **FilmIzyon** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.fullhdfilmizlesene.now/favicon.ico" width="30" style="border-radius:4px;"> | **FullHDFilmizlesene** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl" width="30" style="border-radius:4px;"> | **HDFilmCehennemi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **HdFilmCehennemi2** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmdelisi.one" width="30" style="border-radius:4px;"> | **HDFilmDelisi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="30" style="border-radius:4px;"> | **InatBoxBC** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KanalD** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=kultfilmler.net" width="30" style="border-radius:4px;"> | **KultFilmler** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **LoveFilm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Live** | 22.10.2026 | ⚪ | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Naughty** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="30" style="border-radius:4px;"> | **MRC-Plus** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **OpenAnime** | 23.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=rarefilmm.com" width="30" style="border-radius:4px;"> | **RareFilmm** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp" width="30" style="border-radius:4px;"> | **RecTVBC** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SelcukFlix** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SetFilmIzle** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Showtv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128" width="30" style="border-radius:4px;"> | **Sinefy** | 20.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=sinezy.to" width="30" style="border-radius:4px;"> | **Sinezy** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Startv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://i.imgur.com/LBfX2k3.png" width="30" style="border-radius:4px;"> | **Supercartoons** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **TLC** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Tv8** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TvDiziler** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ufilmizle.com/&size=128" width="30" style="border-radius:4px;"> | **UltraFilmizle** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **Watch2Movies** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-| — | **WebdramaTurkey2** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YabanciDizi** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr" width="30" style="border-radius:4px;"> | **YesilCamTv** | 30.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to" width="30" style="border-radius:4px;"> | **YoTurkish** | 16.11.2026 | 🔴 | `lepotane` | <img src="https://flagcdn.com/w20/gb.png" width="20" alt="en"> |
-
-</details>
-
-<details>
-<summary>📂 <b>manitux-app</b> (1 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **SetFilm** | 25.10.2026 | ⚪ | `manitux-app` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>patr0nq</b> (11 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| — | **DiziPalOriginal** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://filmbip.com/uploads/favicon/original/favicon.webp" width="30" style="border-radius:4px;"> | **FilmBip** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **FullHDFilm** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **KoreanTurk** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://netfree2.cc/mobile/img/nf2/icon_x192.png" width="30" style="border-radius:4px;"> | **NetflixMirror** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/in.png" width="20" alt="hi"> |
-| — | **SinemaCX** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX" width="30" style="border-radius:4px;"> | **Sinewix** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **SuperFilmGeldi** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRanimaci** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **TRasyalog** | 30.11.2026 | 🔴 | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| — | **YTPatron** | 17.09.2026 | ⚪ | `patr0nq` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
-
-<details>
-<summary>📂 <b>pltmustafa</b> (5 Eklenti)</summary>
-
-| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Ülke |
-|:----:|:------------|:------|:------|:-------|:----:|
-| <img src="https://img.icons8.com/color/512/cloud-sync.png" width="30" style="border-radius:4px;"> | **Cloud-Sync** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_party.png" width="30" style="border-radius:4px;"> | **plt-party** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon.png" width="30" style="border-radius:4px;"> | **plt-stream** | 21.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_tv.png" width="30" style="border-radius:4px;"> | **plt-tv** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-| <img src="https://play-lh.googleusercontent.com/eUBvwF8qxYbAB-teSb1o3PSvKDUbjQzJO5xuqAiXzncQo55_Gp9aByEaJ79a1lDS6zecy-SvzOLSK-UIRmcTYQ=s320" width="30" style="border-radius:4px;"> | **trakt-sync** | 17.09.2026 | ⚪ | `pltmustafa` | <img src="https://flagcdn.com/w20/tr.png" width="20" alt="tr"> |
-
-</details>
+| İkon | Eklenti Adı | Tarih | Durum | Kaynak | Türler | Ülke | |
+|:----:|:------------|:------|:------|:-------|:-------|:----:|:---:|
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="32" style="border-radius:4px;"> | **0 WioSinema** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3" width="32" style="border-radius:4px;"> | **0 WioSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/providers/turkishcinestream.png" width="32" style="border-radius:4px;"> | **1 TurkishCineStream** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **1 v10 Spor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/2dir2-spor-gothic.png" width="32" style="border-radius:4px;"> | **2dir2 Spor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **4KFilmIzlesene** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png" width="32" style="border-radius:4px;"> | **AileTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png" width="32" style="border-radius:4px;"> | **AltiYuzAltmisAltiFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=aniarsiv.com&sz=64" width="32" style="border-radius:4px;"> | **AniArsiv** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=animeav1.com" width="32" style="border-radius:4px;"> | **AnimeAV** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://anm.cx/favicon.ico" width="32" style="border-radius:4px;"> | **AnimeciX** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Animejara** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=animeler.live&sz=64" width="32" style="border-radius:4px;"> | **Animeler** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://play-lh.googleusercontent.com/BIE1R3FVOpIoCPxkx3Erfuw5sVc5wVIbeHAcRuTUGesuvc1S1Cr6KYumGVbn7xABuLc=w240-h480" width="32" style="border-radius:4px;"> | **Animely** | 01.12.2026 | 🔴 | `mooncrown04` | Anime, Animemovie, Ova | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=animetr.co&sz=64" width="32" style="border-radius:4px;"> | **AnimeTR** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeworld.ac&size=128" width="32" style="border-radius:4px;"> | **AnimeWorld** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/it.png" width="20" style="vertical-align: middle;"> İtalya | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeyt.cc&size=128" width="32" style="border-radius:4px;"> | **AnimeYTX** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animpow.com/&size=128" width="32" style="border-radius:4px;"> | **AnimPow** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=anizium.co" width="32" style="border-radius:4px;"> | **Anizium** | 01.12.2026 | 🔴 | `mooncrown04` | Anime, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s" width="32" style="border-radius:4px;"> | **Anizm** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://anizm.com.tr/images/logo_128x128.png" width="32" style="border-radius:4px;"> | **AnizmProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Anime, Animemovie, Ova | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ArdaSpor.png" width="32" style="border-radius:4px;"> | **ArdaSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png" width="32" style="border-radius:4px;"> | **AsidbDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/AslanTV.png" width="32" style="border-radius:4px;"> | **AslanTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=64" width="32" style="border-radius:4px;"> | **AsyaAnimeleri** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyabox.co&sz=64" width="32" style="border-radius:4px;"> | **AsyaBox** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyadizi.com&sz=64" width="32" style="border-radius:4px;"> | **AsyaDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyadizileriizle.com&sz=64" width="32" style="border-radius:4px;"> | **Asyadizileriizle** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyafanatikleri.vip&sz=64" width="32" style="border-radius:4px;"> | **AsyaFanatikleri** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://asyafanatiklerim.com/wp-content/uploads/2018/08/md_5aaeb1de75bea.png" width="32" style="border-radius:4px;"> | **AsyaFanatiklerim** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://asyafilmizle.com/favicon.ico" width="32" style="border-radius:4px;"> | **AsyaFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **AsyaFilmIzlesene** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyalog.co&sz=64" width="32" style="border-radius:4px;"> | **AsyaLog** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyamax.com&sz=64" width="32" style="border-radius:4px;"> | **AsyaMax** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyawatch.com&sz=64" width="32" style="border-radius:4px;"> | **AsyaWatch** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **AtomSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.atv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **Atv** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballReplays.png" width="32" style="border-radius:4px;"> | **BasketballReplays** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Others | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BasketballVideo.png" width="32" style="border-radius:4px;"> | **BasketballVideo** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Others | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://www.google.com/s2/favicons?domain=belgeselx.com&sz=64" width="32" style="border-radius:4px;"> | **BelgeselX** | 01.12.2026 | 🔴 | `mooncrown04` | Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BetmatikTV.png" width="32" style="border-radius:4px;"> | **BetmatikTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/BeyazElma.png" width="32" style="border-radius:4px;"> | **BeyazElma** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=bicaps.live&sz=64" width="32" style="border-radius:4px;"> | **BiCaps** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://bingebang.st/icon-512.png" width="32" style="border-radius:4px;"> | **BingeBang** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.birasyadizi.com/&size=16" width="32" style="border-radius:4px;"> | **BirAsyaDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **BirdirbirIPTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **BronzeCloudSports** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.buzfilmizle3.com/favicon.ico" width="32" style="border-radius:4px;"> | **BuzFilmizle3** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=canlidizi.sbs&sz=64" width="32" style="border-radius:4px;"> | **CanliDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=64" width="32" style="border-radius:4px;"> | **CanliTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://cinecat.eu/android-chrome-192x192.png?v=3" width="32" style="border-radius:4px;"> | **CineCat** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://www.google.com/s2/favicons?domain=simkl.com&sz=128" width="32" style="border-radius:4px;"> | **CineSimkl** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png" width="32" style="border-radius:4px;"> | **CineStream** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **CineTmdb** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128" width="32" style="border-radius:4px;"> | **CizgiDiziNet** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128" width="32" style="border-radius:4px;"> | **CizgiFilmIzleInfo** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128" width="32" style="border-radius:4px;"> | **CizgiFilmTv** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online" width="32" style="border-radius:4px;"> | **CizgiMax** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128" width="32" style="border-radius:4px;"> | **CizgiPortal** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgi.site&sz=64" width="32" style="border-radius:4px;"> | **CizgiSite** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=64" width="32" style="border-radius:4px;"> | **CizgiVeDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png" width="32" style="border-radius:4px;"> | **ClipBox** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://img.icons8.com/color/512/cloud-sync.png" width="32" style="border-radius:4px;"> | **Cloud-Sync** | 01.12.2026 | 🔴 | `mooncrown04` | All | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="32" style="border-radius:4px;"> | **CNCVerseDisneyPlus** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="32" style="border-radius:4px;"> | **CNCVerseHotstar** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="32" style="border-radius:4px;"> | **CNCVerseNetflix** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="32" style="border-radius:4px;"> | **CNCVersePrimeVideo** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Crex.png" width="32" style="border-radius:4px;"> | **Crex** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **CricifyProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| — | **CS3MProvider** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DaddyLive.jpg" width="32" style="border-radius:4px;"> | **DaddyLive** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.ddizi.im/favicon.ico" width="32" style="border-radius:4px;"> | **DDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128" width="32" style="border-radius:4px;"> | **DDiziAlternatif** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=ddizibox.org&sz=64" width="32" style="border-radius:4px;"> | **DDiziBox** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=ddizimag2.icu&sz=64" width="32" style="border-radius:4px;"> | **DDizimag** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=deokwave.com&sz=64" width="32" style="border-radius:4px;"> | **Deokwave** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/providers/Dexter.png" width="32" style="border-radius:4px;"> | **Dexter** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=diziabi.net&sz=64" width="32" style="border-radius:4px;"> | **DiziAbi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=diziasia.com" width="32" style="border-radius:4px;"> | **DiziAsia** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.diziasya.com&size=32" width="32" style="border-radius:4px;"> | **DiziAsya** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizibaba.icu&sz=64" width="32" style="border-radius:4px;"> | **Dizibaba** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizibal.org&sz=128" width="32" style="border-radius:4px;"> | **DiziBal** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizibol.org&sz=128" width="32" style="border-radius:4px;"> | **DiziBol** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.dizibox.de&sz=64" width="32" style="border-radius:4px;"> | **DiziBox** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128" width="32" style="border-radius:4px;"> | **DiziBoxAlternatif** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=64" width="32" style="border-radius:4px;"> | **DiziboxIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=diziboxtv.com&sz=64" width="32" style="border-radius:4px;"> | **DiziBoxTv** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizican.cc&sz=64" width="32" style="border-radius:4px;"> | **DiziCaN** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://dizicehennemi.live/favicon.ico" width="32" style="border-radius:4px;"> | **DiziCehennemi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.dizidad.com/favicon.ico" width="32" style="border-radius:4px;"> | **DiziDad** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizifilmizle.to&sz=64" width="32" style="border-radius:4px;"> | **DiziFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizifilm.org/dizi/breaking-bad/sezon-1/bolum-2&size=128" width="32" style="border-radius:4px;"> | **DiziFilmORG** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizifon.cc&sz=64" width="32" style="border-radius:4px;"> | **Dizifon** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizigecesi.com/tr&size=128" width="32" style="border-radius:4px;"> | **Dizigecesi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizigom1.co&sz=64" width="32" style="border-radius:4px;"> | **DiziGom** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=diziizle2.icu&sz=64" width="32" style="border-radius:4px;"> | **Diziizle** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://dizikorea.vip&sz=64" width="32" style="border-radius:4px;"> | **DiziKorea** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=64" width="32" style="border-radius:4px;"> | **Dizikorea3** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizikutusu.com&sz=64" width="32" style="border-radius:4px;"> | **DiziKutusu** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizilab.cc&sz=64" width="32" style="border-radius:4px;"> | **Dizilab** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://dizi73.life&sz=64" width="32" style="border-radius:4px;"> | **DiziLife** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizilla.club&sz=64" width="32" style="border-radius:4px;"> | **Dizilla** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **DiziMag** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizimanya.com&sz=64" width="32" style="border-radius:4px;"> | **Dizimanya** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizimodu.com&sz=64" width="32" style="border-radius:4px;"> | **DiziModu** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://www.dizimom.surf&sz=64" width="32" style="border-radius:4px;"> | **DiziMom** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizipal2142.com&sz=64" width="32" style="border-radius:4px;"> | **DiziPal** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://dizipal2142.com&sz=64" width="32" style="border-radius:4px;"> | **DiziPal2** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png" width="32" style="border-radius:4px;"> | **DiziPalHub** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://dizipal2036.com&sz=64" width="32" style="border-radius:4px;"> | **DiziPalOriginal** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128" width="32" style="border-radius:4px;"> | **DiziPalOrijinal** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizipod.com&sz=64" width="32" style="border-radius:4px;"> | **DiziPod** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizirella.one&sz=64" width="32" style="border-radius:4px;"> | **Dizirella** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://diziroll.club/favicon.ico" width="32" style="border-radius:4px;"> | **DiziRoll** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizisol.com&sz=64" width="32" style="border-radius:4px;"> | **DiziSol** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=dizist.live&sz=64" width="32" style="border-radius:4px;"> | **Dizist** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://diziwatch.org/favicon.ico" width="32" style="border-radius:4px;"> | **DiziWatch** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://www.diziyo.so&sz=64" width="32" style="border-radius:4px;"> | **DiziYo** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png" width="32" style="border-radius:4px;"> | **DiziYou** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.dmax.com.tr&sz=64" width="32" style="border-radius:4px;"> | **DMax** | 01.12.2026 | 🔴 | `mooncrown04` | Belgesel, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png" width="32" style="border-radius:4px;"> | **DmaxDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://documentaryarea.com&size=128" width="32" style="border-radius:4px;"> | **DocumentaryArea** | 01.12.2026 | 🔴 | `mooncrown04` | Belgesel | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DomatesTV.webp" width="32" style="border-radius:4px;"> | **DomatesTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DominoTV.png" width="32" style="border-radius:4px;"> | **DominoTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png" width="32" style="border-radius:4px;"> | **Donkey** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png" width="32" style="border-radius:4px;"> | **DramaBox** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://dramadizilerim.com&sz=64" width="32" style="border-radius:4px;"> | **DramaDizilerim** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://dramadunyam.org/favicon.ico" width="32" style="border-radius:4px;"> | **DramaDunyam** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png" width="32" style="border-radius:4px;"> | **DramaFlix** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://dramavakti.com/favicon.ico" width="32" style="border-radius:4px;"> | **DramaVakti** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png" width="32" style="border-radius:4px;"> | **EloDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="32" style="border-radius:4px;"> | **EnglishW** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://filmbip.com/uploads/favicon/original/favicon.webp" width="32" style="border-radius:4px;"> | **FilmBip** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://filmburada.com/favicon.ico" width="32" style="border-radius:4px;"> | **FilmBurada** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmizle.ink&sz=64" width="32" style="border-radius:4px;"> | **FilmciBaba** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmdozu.com&sz=64" width="32" style="border-radius:4px;"> | **FilmDozu** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip&sz=64" width="32" style="border-radius:4px;"> | **FilmEkseni** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmgecesi.vip&sz=64" width="32" style="border-radius:4px;"> | **Filmgecesi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://www.filmhane.shop&sz=64" width="32" style="border-radius:4px;"> | **FilmHane** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmifullizle.news&sz=64" width="32" style="border-radius:4px;"> | **FilmiFullizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://hdfilmizle.biz/og-cover.jpg" width="32" style="border-radius:4px;"> | **Filmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://filmizlehell.net/favicon.ico" width="32" style="border-radius:4px;"> | **FilmizleHell** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmizyon.com/&size=64" width="32" style="border-radius:4px;"> | **FilmIzyon** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128" width="32" style="border-radius:4px;"> | **FilmIzzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Filmİzlesene** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=filmkovasi.co&sz=64" width="32" style="border-radius:4px;"> | **FilmKovasi** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://www.filmmakinesi.to&sz=64" width="32" style="border-radius:4px;"> | **FilmMakinesi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://filmmirasim.ktb.gov.tr/favicon-r.png" width="32" style="border-radius:4px;"> | **Filmmirasım** | 01.12.2026 | 🔴 | `mooncrown04` | Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128" width="32" style="border-radius:4px;"> | **FilmModu** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmzal.me/&size=128" width="32" style="border-radius:4px;"> | **Filmzal** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| — | **FlickReels** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128" width="32" style="border-radius:4px;"> | **FlixNetwork** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/footballreplay.png" width="32" style="border-radius:4px;"> | **FootballReplay** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV, Dizi, Film | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png" width="32" style="border-radius:4px;"> | **FreeDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=fullhdfilm.us&sz=64" width="32" style="border-radius:4px;"> | **FullHDFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.fullhdfilmizlesene.now/favicon.ico" width="32" style="border-radius:4px;"> | **FullHDFilmizlesene** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **FullHDFilmİzlede** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **FullHDIzle** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.giniko.com/images/favicon.ico" width="32" style="border-radius:4px;"> | **GinikoCanli** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **GolgeTV** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png" width="32" style="border-radius:4px;"> | **GreatDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl" width="32" style="border-radius:4px;"> | **HDFilmCehennemi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi2.biz&sz=64" width="32" style="border-radius:4px;"> | **HdFilmCehennemi2** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **HDFilmCehennemiAlternatif** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=hdfilmdelisi.one" width="32" style="border-radius:4px;"> | **HDFilmDelisi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=hdfilmdiziizle.com&sz=64" width="32" style="border-radius:4px;"> | **HDFilmDiziIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmizle.life/rally-caps/&size=128" width="32" style="border-radius:4px;"> | **HDFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.best&sz=64" width="32" style="border-radius:4px;"> | **HDFilmizleBest** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128" width="32" style="border-radius:4px;"> | **HDFilmIzleInk** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128" width="32" style="border-radius:4px;"> | **HDFilmIzleVip** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **HDFilmSitesi** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://hdkore1.com/storage/logos/image/darkhdkorelogo_698f2cdb704b8.png.perf2-logo.webp" width="32" style="border-radius:4px;"> | **Hdkore** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Hesgoal.png" width="32" style="border-radius:4px;"> | **Hesgoal** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png" width="32" style="border-radius:4px;"> | **HiDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png" width="32" style="border-radius:4px;"> | **HintFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/builds/assets/hintfilmizle.png" width="32" style="border-radius:4px;"> | **HintFilmİzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **IkiDirIkiSpor** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="32" style="border-radius:4px;"> | **InatBox** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png" width="32" style="border-radius:4px;"> | **InatBoxBC** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=diziboxen.top&sz=64" width="32" style="border-radius:4px;"> | **InatTV** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **InternetArchive** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/InterSporTV.png" width="32" style="border-radius:4px;"> | **InterSporTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **iptvSevenler** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.izle7.com&sz=64" width="32" style="border-radius:4px;"> | **Izle7** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **IzleAI** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=izlefilm.net&sz=64" width="32" style="border-radius:4px;"> | **IzleFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128" width="32" style="border-radius:4px;"> | **IzleOyna** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film, Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.jestyayin970.com/logo.png" width="32" style="border-radius:4px;"> | **JestYayin** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://jetfilmizle.now&sz=64" width="32" style="border-radius:4px;"> | **JetFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **KacakSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.kanald.com.tr&sz=64" width="32" style="border-radius:4px;"> | **KanalD** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/kick.png" width="32" style="border-radius:4px;"> | **KICK Türkiye - Latte** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://kick.com&size=48" width="32" style="border-radius:4px;"> | **KickTR** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/koalatv.png" width="32" style="border-radius:4px;"> | **KoalaTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/providers/KoolTV.png" width="32" style="border-radius:4px;"> | **Kool TV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=koreanturk.com&sz=64" width="32" style="border-radius:4px;"> | **KoreanTurk** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://kralfilmizle.net/wp-content/uploads/2026/11/cropped-kralinyerilogo-1-32x32.webp" width="32" style="border-radius:4px;"> | **KralFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/KralSporHD.png" width="32" style="border-radius:4px;"> | **KralSporHD** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorplus.png" width="32" style="border-radius:4px;"> | **KraptorPlus** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film, Anime, Çizgi Film, Asya Dizisi, Animemovie | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=kultfilmler.net" width="32" style="border-radius:4px;"> | **KultFilmler** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **LeoTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://liderfilmizle.vip/favicon.ico" width="32" style="border-radius:4px;"> | **LiderFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128" width="32" style="border-radius:4px;"> | **LiderFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png" width="32" style="border-radius:4px;"> | **LightFlix** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/LiveXTV.png" width="32" style="border-radius:4px;"> | **LiveXTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **LivXowProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png" width="32" style="border-radius:4px;"> | **LoveDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://lovefilmizle.net&sz=64" width="32" style="border-radius:4px;"> | **LoveFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MacKeyfi.png" width="32" style="border-radius:4px;"> | **MacKeyfi** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MahsunSports.jpg" width="32" style="border-radius:4px;"> | **MahsunSports** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png" width="32" style="border-radius:4px;"> | **Mapple** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png" width="32" style="border-radius:4px;"> | **McDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioLand/main/assets/icon.png" width="32" style="border-radius:4px;"> | **MegaWio** | 01.12.2026 | 🔴 | `mooncrown04` | Others | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **MicroDrama** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://minidiziizle.com/wp-content/uploads/2026/07/minidiziizle-1.png" width="32" style="border-radius:4px;"> | **MiniDiziIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=64" width="32" style="border-radius:4px;"> | **MinikaCocuk** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=64" width="32" style="border-radius:4px;"> | **MinikaGO** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **MinuteDrama** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/master/.github/icons/logo/mirrorverseicon.png" width="32" style="border-radius:4px;"> | **MirrorVerse** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **MoreShort** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png" width="32" style="border-radius:4px;"> | **MovieBoxProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Canlı TV | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="32" style="border-radius:4px;"> | **MRC-Live** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="32" style="border-radius:4px;"> | **MRC-Naughty** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/lepotane/MRC-builds/builds/icon.png" width="32" style="border-radius:4px;"> | **MRC-Plus** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png" width="32" style="border-radius:4px;"> | **MtDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png" width="32" style="border-radius:4px;"> | **MuseDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png" width="32" style="border-radius:4px;"> | **MyDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="32" style="border-radius:4px;"> | **NebulaSports** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=netfilmizle.com&sz=64" width="32" style="border-radius:4px;"> | **NetFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://netfree2.cc/mobile/img/nf2/icon_x192.png" width="32" style="border-radius:4px;"> | **NetflixMirror** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/NetShort.png" width="32" style="border-radius:4px;"> | **NetShort** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png" width="32" style="border-radius:4px;"> | **NetVGold** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png" width="32" style="border-radius:4px;"> | **NewTVLive** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **NowTV** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Ntvs.png" width="32" style="border-radius:4px;"> | **Ntvs** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png" width="32" style="border-radius:4px;"> | **OiDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.onepacetr.net/&size=128" width="32" style="border-radius:4px;"> | **OnePaceTr** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=onlinedizi.eu&sz=64" width="32" style="border-radius:4px;"> | **OnlineDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://onlinefilmizle.net/favicon.ico" width="32" style="border-radius:4px;"> | **OnlineFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=openani.me&sz=64" width="32" style="border-radius:4px;"> | **OpenAnime** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=720pizle.my&sz=64" width="32" style="border-radius:4px;"> | **P720pizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png" width="32" style="border-radius:4px;"> | **PapazSports** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PatronHD.png" width="32" style="border-radius:4px;"> | **PatronHD** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **PlayZTVProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_party.png" width="32" style="border-radius:4px;"> | **plt-party** | 01.12.2026 | 🔴 | `mooncrown04` | All | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon.png" width="32" style="border-radius:4px;"> | **plt-stream** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/pltmustafa/plt-stream/master/icon_tv.png" width="32" style="border-radius:4px;"> | **plt-tv** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powerdizi.png" width="32" style="border-radius:4px;"> | **powerboard Dizi - Latte** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powersinema.png" width="32" style="border-radius:4px;"> | **powerboard Sinema - Latte** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **PowerSinema** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Puhu** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=puhutv.com&sz=64" width="32" style="border-radius:4px;"> | **PuhuTV** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/racereplay.png" width="32" style="border-radius:4px;"> | **RaceReplay** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV, Dizi, Film | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=rarefilmm.com" width="32" style="border-radius:4px;"> | **RareFilmm** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rectvapk.cc&size=128" width="32" style="border-radius:4px;"> | **RecTV** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Canlı TV, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp" width="32" style="border-radius:4px;"> | **RecTVBC** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Canlı TV, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=roketdizi.life&sz=64" width="32" style="border-radius:4px;"> | **RoketDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://seicode.net/favicon.png" width="32" style="border-radius:4px;"> | **SeiCode** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=selcukflix.com&sz=64" width="32" style="border-radius:4px;"> | **SelcukFlix** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/SelcukSports.png" width="32" style="border-radius:4px;"> | **SelcukSports** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=64" width="32" style="border-radius:4px;"> | **SetFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.setfilmizle.uk&sz=64" width="32" style="border-radius:4px;"> | **SetFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png" width="32" style="border-radius:4px;"> | **SevenReels** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| — | **SeyirTURK** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://sezonlukdizi.cc&sz=64" width="32" style="border-radius:4px;"> | **SezonlukDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://shortizle.com/pwa/shortizle-apple-180.png" width="32" style="border-radius:4px;"> | **Shortizle** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **ShortMax** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png" width="32" style="border-radius:4px;"> | **ShortsWave** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **ShotShort** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.showtv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **Showtv** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128" width="32" style="border-radius:4px;"> | **Sinefy** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.sinema.cx&sz=64" width="32" style="border-radius:4px;"> | **SinemaCX** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128" width="32" style="border-radius:4px;"> | **SinemaGG** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Belgesel | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://sinemaizle.org/favicon.ico" width="32" style="border-radius:4px;"> | **SinemaIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=sinemakolik.com&sz=64" width="32" style="border-radius:4px;"> | **Sinemakolik** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png" width="32" style="border-radius:4px;"> | **SinemaTV** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Çizgi Film | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://www.google.com/s2/favicons?domain=sinemetrik.com&sz=64" width="32" style="border-radius:4px;"> | **Sinemetrik** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX" width="32" style="border-radius:4px;"> | **Sinewix** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=sinezy.to" width="32" style="border-radius:4px;"> | **Sinezy** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=sonanime.com&sz=64" width="32" style="border-radius:4px;"> | **SonAnime** | 01.12.2026 | 🔴 | `mooncrown04` | Anime, Animemovie | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **SportzxProvider** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png" width="32" style="border-radius:4px;"> | **StardustTV** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.startv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **Startv** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/assets/stbtv.png" width="32" style="border-radius:4px;"> | **StbTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/StreamEast.png" width="32" style="border-radius:4px;"> | **StreamEast** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Streamed.png" width="32" style="border-radius:4px;"> | **Streamed** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=streamimdb.ru&sz=64" width="32" style="border-radius:4px;"> | **StreamImdb** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://i.imgur.com/LBfX2k3.png" width="32" style="border-radius:4px;"> | **Supercartoons** | 01.12.2026 | 🔴 | `mooncrown04` | Çizgi Film | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://www.google.com/s2/favicons?domain=www.superfilmgeldi.info&sz=64" width="32" style="border-radius:4px;"> | **SuperFilmGeldi** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **SyncPlugin** | 01.12.2026 | 🔴 | `mooncrown04` | Others | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| — | **Tafdi** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/Taraftarium24.png" width="32" style="border-radius:4px;"> | **Taraftarium24** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="32" style="border-radius:4px;"> | **TestDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **TLC** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=64" width="32" style="border-radius:4px;"> | **TLCtr** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TmdbProvider** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TorrentFilm** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=turkceanime.com&sz=64" width="32" style="border-radius:4px;"> | **Toruko** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://play-lh.googleusercontent.com/eUBvwF8qxYbAB-teSb1o3PSvKDUbjQzJO5xuqAiXzncQo55_Gp9aByEaJ79a1lDS6zecy-SvzOLSK-UIRmcTYQ=s320" width="32" style="border-radius:4px;"> | **trakt-sync** | 01.12.2026 | 🔴 | `mooncrown04` | All | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=tranimaci.com&sz=64" width="32" style="border-radius:4px;"> | **TRanimaci** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tranimeizle.io/&size=128" width="32" style="border-radius:4px;"> | **TrAnimeIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=asyalog.com&sz=64" width="32" style="border-radius:4px;"> | **TRasyalog** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=64" width="32" style="border-radius:4px;"> | **TrDiziIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/TRGoals.png" width="32" style="border-radius:4px;"> | **TRGoals** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=64" width="32" style="border-radius:4px;"> | **TRT1** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png" width="32" style="border-radius:4px;"> | **TryDrama** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.turkanime.co&sz=64" width="32" style="border-radius:4px;"> | **TurkAnime** | 01.12.2026 | 🔴 | `mooncrown04` | Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=turkanime.live&sz=64" width="32" style="border-radius:4px;"> | **TurkAnimeTV** | 01.12.2026 | 🔴 | `mooncrown04` | Anime, Animemovie | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://turkcecizgifilmarsivi.online/images/pwa/icon-192.png" width="32" style="border-radius:4px;"> | **TurkceCizgiFilmArsivi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=turkcedizi.com&sz=64" width="32" style="border-radius:4px;"> | **TurkceDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://i.imgur.com/Cff8v6J.png" width="32" style="border-radius:4px;"> | **Turkdizileri** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TurkishCineStream** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=themoviedb.org" width="32" style="border-radius:4px;"> | **TurkishW** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TurkSCanliTV** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TurkSinema** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/support-qr.png" width="32" style="border-radius:4px;"> | **TurkSinemaDestek** | 01.12.2026 | 🔴 | `mooncrown04` | Others | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **TurkSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **TurkSporDestek** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=tv2.com.tr&sz=64" width="32" style="border-radius:4px;"> | **TV2** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=www.tv8.com.tr&sz=64" width="32" style="border-radius:4px;"> | **Tv8** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=64" width="32" style="border-radius:4px;"> | **TvDiziler** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Twitch** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **UgurFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ufilmizle.com/&size=128" width="32" style="border-radius:4px;"> | **UltraFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **v10 Spor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Vavoo** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **vavooSpor** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **VegolTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png" width="32" style="border-radius:4px;"> | **Velarium** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://www.google.com/s2/favicons?domain=venusfilmizle.com&sz=64" width="32" style="border-radius:4px;"> | **VenusFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png" width="32" style="border-radius:4px;"> | **VibeShort** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Vidmody** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp" width="32" style="border-radius:4px;"> | **VionTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VivoXSpor.png" width="32" style="border-radius:4px;"> | **VivoXSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/VionTV.webp" width="32" style="border-radius:4px;"> | **VİONTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **Warflix** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=64" width="32" style="border-radius:4px;"> | **Watch2Movies** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webdramaturkey.org/&size=40" width="32" style="border-radius:4px;"> | **WebDramaTurkey** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://webdramaturkey2.com&sz=64" width="32" style="border-radius:4px;"> | **WebdramaTurkey2** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Film, Anime, Others | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=webfilmizle.com&sz=64" width="32" style="border-radius:4px;"> | **WebFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=weboo.com.tr&sz=64" width="32" style="border-radius:4px;"> | **Weboo** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=https://webteizle3.xyz&sz=64" width="32" style="border-radius:4px;"> | **Webteizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=64" width="32" style="border-radius:4px;"> | **WFilmIzle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **WFilmİzle** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioAsya/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WioAsya** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Asya Dizisi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WioCinema** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WioIPTVPanels** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WiojeltSpor/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WiojeltSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.gif" width="32" style="border-radius:4px;"> | **WioPollTest** | 01.12.2026 | 🔴 | `mooncrown04` | Others | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WioShort** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png" width="32" style="border-radius:4px;"> | **WioSinema** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi, Anime | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png" width="32" style="border-radius:4px;"> | **WioSpor** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV, Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/builds/icon.png" width="32" style="border-radius:4px;"> | **WioSync** | 01.12.2026 | 🔴 | `mooncrown04` | Others | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=64" width="32" style="border-radius:4px;"> | **YabanciDizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yenikaynak.com/&size=16" width="32" style="border-radius:4px;"> | **YeniKaynak** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **YerelDiziler** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **YerelProgramlar** | 01.12.2026 | 🔴 | `mooncrown04` | — | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?domain=yerlidiziler.com.tr&sz=64" width="32" style="border-radius:4px;"> | **YerliDiziler** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr" width="32" style="border-radius:4px;"> | **YesilCamTv** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.google.com/s2/favicons?sz=64&domain=yoturkish.to" width="32" style="border-radius:4px;"> | **YoTurkish** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi | <img src="https://flagcdn.com/w20/gb.png" width="20" style="vertical-align: middle;"> İngiltere | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png" width="32" style="border-radius:4px;"> | **Youku** | 01.12.2026 | 🔴 | `mooncrown04` | Asya Dizisi, Dizi | <img src="https://flagcdn.com/w20/un.png" width="20" style="vertical-align: middle;"> Bilinmiyor | |
+| <img src="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128" width="32" style="border-radius:4px;"> | **Youtube** | 01.12.2026 | 🔴 | `mooncrown04` | Film, Canlı TV, Music, Dizi | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.youtube.com/s/desktop/f506bd45/img/favicon_144x144.png" width="32" style="border-radius:4px;"> | **YouTubeDiziFilm** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| — | **YTPatron** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://en.yts-official.mx&size=128" width="32" style="border-radius:4px;"> | **YTS** | 01.12.2026 | 🔴 | `mooncrown04` | Torrent | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/ZbahisTV.png" width="32" style="border-radius:4px;"> | **ZbahisTV** | 01.12.2026 | 🔴 | `mooncrown04` | Canlı TV | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://zdizi.com/favicon.ico" width="32" style="border-radius:4px;"> | **Zdizi** | 01.12.2026 | 🔴 | `mooncrown04` | Dizi, Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
+| <img src="https://www.zipfilmizle.org/favicon.ico" width="32" style="border-radius:4px;"> | **ZipFilmizle** | 01.12.2026 | 🔴 | `mooncrown04` | Film | <img src="https://flagcdn.com/w20/tr.png" width="20" style="vertical-align: middle;"> Türkiye | |
