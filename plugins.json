@@ -1544,7 +1544,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 271998,
+    "fileSize": 272406,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -1554,7 +1554,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "25",
+    "version": "26",
     "internalName": "InatTV",
     "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/InatTV.cs3",
@@ -3773,7 +3773,7 @@
     ],
     "version": "1",
     "internalName": "AniArsiv",
-    "description": "🔴 Wiojelt 14.12.2026 AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
+    "description": "🔴 Wiojelt 17.12.2026 AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/AniArsiv.cs3",
     "name": "AniArsiv"
   },
@@ -4395,10 +4395,10 @@
     "name": "4KFilmIzlesene"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmkovasi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 193410,
+    "fileSize": 194166,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -4407,9 +4407,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "16",
+    "version": "18",
     "internalName": "FilmKovasi",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmKovasi.cs3",
     "name": "FilmKovasi"
   },
@@ -4482,10 +4482,10 @@
     "name": "IzleAI"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/roketdizi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 202482,
+    "fileSize": 202993,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -4495,9 +4495,9 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "11",
+    "version": "12",
     "internalName": "RoketDizi",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/RoketDizi.cs3",
     "name": "RoketDizi"
   },
@@ -5920,10 +5920,10 @@
     "name": "AsyaBox"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 204434,
+    "fileSize": 204937,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -5932,17 +5932,17 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": "16",
+    "version": "17",
     "internalName": "AsyaDizi",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/AsyaDizi.cs3",
     "name": "AsyaDizi"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyadizileriizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 205204,
+    "fileSize": 205701,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -5951,9 +5951,9 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": "19",
+    "version": "20",
     "internalName": "Asyadizileriizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Asyadizileriizle.cs3",
     "name": "Asyadizileriizle"
   },
@@ -5978,10 +5978,10 @@
     "name": "AsyaLog"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/canlidizi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 165709,
+    "fileSize": 197519,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -5990,9 +5990,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "CanliDizi",
-    "description": "🔴 F0Rextasy 05.12.2026 CanliDizi — Türkçe içerik",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/CanliDizi.cs3",
     "name": "CanliDizi"
   },
@@ -6000,7 +6000,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 189989,
+    "fileSize": 190444,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6009,17 +6009,17 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "DDizimag",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DDizimag.cs3",
     "name": "DDizimag"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/diziabi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 199470,
+    "fileSize": 199956,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6028,17 +6028,17 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "14",
+    "version": "15",
     "internalName": "DiziAbi",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziAbi.cs3",
     "name": "DiziAbi"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizibaba.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 169557,
+    "fileSize": 186877,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6047,9 +6047,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "14",
+    "version": "15",
     "internalName": "Dizibaba",
-    "description": "🔴 F0Rextasy 08.12.2026 Dizibaba — Türkçe dublaj/altyazılı film arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizibaba.cs3",
     "name": "Dizibaba"
   },
@@ -6073,10 +6073,10 @@
     "name": "DiziboxIzle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizican.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 216633,
+    "fileSize": 217078,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6085,17 +6085,17 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "24",
+    "version": "25",
     "internalName": "DiziCaN",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziCaN.cs3",
     "name": "DiziCaN"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizikorea3.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 199908,
+    "fileSize": 200441,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6104,17 +6104,17 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": "21",
+    "version": "22",
     "internalName": "Dizikorea3",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizikorea3.cs3",
     "name": "Dizikorea3"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizilab.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 179169,
+    "fileSize": 192857,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6123,9 +6123,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "13",
+    "version": "15",
     "internalName": "Dizilab",
-    "description": "🔴 F0Rextasy 14.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizilab.cs3",
     "name": "Dizilab"
   },
@@ -6149,10 +6149,10 @@
     "name": "Dizimanya"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizisol.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 166481,
+    "fileSize": 198157,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6162,9 +6162,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "5",
+    "version": "7",
     "internalName": "DiziSol",
-    "description": "🔴 F0Rextasy 05.12.2026 DiziSol — Yabancı dizi ve film arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziSol.cs3",
     "name": "DiziSol"
   },
@@ -6172,7 +6172,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 203609,
+    "fileSize": 208972,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6181,9 +6181,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "20",
+    "version": "24",
     "internalName": "Dizist",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizist.cs3",
     "name": "Dizist"
   },
@@ -6227,10 +6227,10 @@
     "name": "IzleFilm"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/puhutv.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 160310,
+    "fileSize": 192115,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6240,9 +6240,9 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "9",
+    "version": "10",
     "internalName": "PuhuTV",
-    "description": "🔴 F0Rextasy 05.12.2026 PuhuTV — Yerli diziler, puhutv Orijinal yapımlar, filmler ve belgeseller",
+    "description": "🔴 F0Rextasy 17.12.2026 Yerli dizi, orijinal yapım ve film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/PuhuTV.cs3",
     "name": "PuhuTV"
   },
@@ -6287,10 +6287,10 @@
     "name": "SonAnime"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/turkanimetv.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 164659,
+    "fileSize": 196538,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6300,17 +6300,17 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": "6",
+    "version": "7",
     "internalName": "TurkAnimeTV",
-    "description": "🔴 F0Rextasy 05.12.2026 Türk Anime TV — Türkçe altyazılı anime izle",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı anime arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/TurkAnimeTV.cs3",
     "name": "TurkAnimeTV"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/turkcedizi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 172874,
+    "fileSize": 204453,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6320,9 +6320,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "19",
+    "version": "20",
     "internalName": "TurkceDizi",
-    "description": "🔴 F0Rextasy 05.12.2026 TurkceDizi — Türkçe içerik",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/TurkceDizi.cs3",
     "name": "TurkceDizi"
   },
@@ -6330,7 +6330,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 197616,
+    "fileSize": 198038,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6340,7 +6340,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "Weboo",
     "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Weboo.cs3",
@@ -6367,10 +6367,10 @@
     "name": "DiziBoxTv"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizifon.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 211527,
+    "fileSize": 212019,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6379,9 +6379,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "20",
+    "version": "21",
     "internalName": "Dizifon",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizifon.cs3",
     "name": "Dizifon"
   },
@@ -6389,7 +6389,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 202738,
+    "fileSize": 203205,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6398,7 +6398,7 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": "13",
+    "version": "15",
     "internalName": "AnimeTR",
     "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı anime ve donghua arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/AnimeTR.cs3",
@@ -6443,10 +6443,10 @@
     "name": "AsyaMax"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/bicaps.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 165675,
+    "fileSize": 197282,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6455,9 +6455,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "7",
+    "version": "8",
     "internalName": "BiCaps",
-    "description": "🔴 F0Rextasy 05.12.2026 BiCaps — Türkçe dublaj & altyazılı HD film arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/BiCaps.cs3",
     "name": "BiCaps"
   },
@@ -6519,10 +6519,10 @@
     "name": "DiziModu"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmdozu.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 152782,
+    "fileSize": 185591,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6531,17 +6531,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "10",
+    "version": "12",
     "internalName": "FilmDozu",
-    "description": "🔴 F0Rextasy 05.12.2026 FilmDozu — Türkçe dublaj & altyazılı film arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmDozu.cs3",
     "name": "FilmDozu"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmgecesi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 161517,
+    "fileSize": 193339,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6551,9 +6551,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "9",
+    "version": "10",
     "internalName": "Filmgecesi",
-    "description": "🔴 F0Rextasy 05.12.2026 Filmgecesi — Türkçe dublajlı film arşivi ve film serileri",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Filmgecesi.cs3",
     "name": "Filmgecesi"
   },
@@ -6578,10 +6578,10 @@
     "name": "Izle7"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/nowtv.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 158156,
+    "fileSize": 189766,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6591,17 +6591,17 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "6",
+    "version": "7",
     "internalName": "NowTV",
-    "description": "🔴 F0Rextasy 05.12.2026 NowTV — Türkçe dizi, program ve film arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 NOW dizi, program ve film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/NowTV.cs3",
     "name": "NowTV"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinedizi.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 196414,
+    "fileSize": 196843,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6610,9 +6610,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "16",
+    "version": "17",
     "internalName": "OnlineDizi",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/OnlineDizi.cs3",
     "name": "OnlineDizi"
   },
@@ -6655,10 +6655,10 @@
     "name": "Toruko"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/trt1.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 160026,
+    "fileSize": 194552,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6667,9 +6667,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "7",
+    "version": "10",
     "internalName": "TRT1",
-    "description": "🔴 F0Rextasy 05.12.2026 TRT1 — TRT 1 dizi arşivi ve güncel bölümler",
+    "description": "🔴 F0Rextasy 17.12.2026 TRT 1 dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/TRT1.cs3",
     "name": "TRT1"
   },
@@ -6697,7 +6697,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 194018,
+    "fileSize": 194491,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6706,17 +6706,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "VenusFilmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/VenusFilmizle.cs3",
     "name": "VenusFilmizle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/webfilmizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 191468,
+    "fileSize": 191976,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6725,9 +6725,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "WebFilmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/WebFilmizle.cs3",
     "name": "WebFilmizle"
   },
@@ -6751,10 +6751,10 @@
     "name": "YerliDiziler"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/asyafilmizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190364,
+    "fileSize": 190792,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6764,17 +6764,17 @@
       "AsianDrama",
       "Movie"
     ],
-    "version": "9",
+    "version": "10",
     "internalName": "AsyaFilmIzle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/AsyaFilmIzle.cs3",
     "name": "AsyaFilmIzle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/buzfilmizle3.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 192392,
+    "fileSize": 192906,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6783,9 +6783,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "BuzFilmizle3",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/BuzFilmizle3.cs3",
     "name": "BuzFilmizle3"
   },
@@ -6793,7 +6793,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 190281,
+    "fileSize": 190671,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6803,9 +6803,9 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "7",
+    "version": "8",
     "internalName": "DDiziBox",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DDiziBox.cs3",
     "name": "DDiziBox"
   },
@@ -6813,7 +6813,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 201596,
+    "fileSize": 202071,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6824,17 +6824,17 @@
       "Movie",
       "Anime"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "DiziCehennemi",
     "description": "🔴 F0Rextasy 17.12.2026 Türkçe film, dizi ve anime arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziCehennemi.cs3",
     "name": "DiziCehennemi"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/dizidad.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 193043,
+    "fileSize": 193469,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6843,9 +6843,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "DiziDad",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziDad.cs3",
     "name": "DiziDad"
   },
@@ -6853,7 +6853,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198265,
+    "fileSize": 200148,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6862,7 +6862,7 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "11",
+    "version": "13",
     "internalName": "DiziRoll",
     "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziRoll.cs3",
@@ -6889,10 +6889,10 @@
     "name": "DramaVakti"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmburada.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 164657,
+    "fileSize": 196447,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6902,17 +6902,17 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "6",
+    "version": "7",
     "internalName": "FilmBurada",
-    "description": "🔴 F0Rextasy 05.12.2026 FilmBurada — Türkçe dublaj/altyazılı film ve dizi arşivi",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmBurada.cs3",
     "name": "FilmBurada"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmcibaba.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 192604,
+    "fileSize": 193120,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6922,17 +6922,17 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "9",
+    "version": "10",
     "internalName": "FilmciBaba",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmciBaba.cs3",
     "name": "FilmciBaba"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmifullizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 187476,
+    "fileSize": 187940,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6941,9 +6941,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "FilmiFullizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmiFullizle.cs3",
     "name": "FilmiFullizle"
   },
@@ -6951,7 +6951,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 191542,
+    "fileSize": 192076,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6960,17 +6960,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "Filmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Filmizle.cs3",
     "name": "Filmizle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmizlehell.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 185800,
+    "fileSize": 186285,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -6979,9 +6979,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "10",
+    "version": "11",
     "internalName": "FilmizleHell",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmizleHell.cs3",
     "name": "FilmizleHell"
   },
@@ -7006,10 +7006,10 @@
     "name": "Hdkore"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/kralfilmizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 186239,
+    "fileSize": 186808,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7019,9 +7019,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "8",
+    "version": "10",
     "internalName": "KralFilmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/KralFilmizle.cs3",
     "name": "KralFilmizle"
   },
@@ -7046,10 +7046,10 @@
     "name": "LiderFilm"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/onlinefilmizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 182682,
+    "fileSize": 183132,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7058,17 +7058,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "7",
+    "version": "8",
     "internalName": "OnlineFilmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/OnlineFilmizle.cs3",
     "name": "OnlineFilmizle"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/sinemaizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 198601,
+    "fileSize": 199035,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7078,9 +7078,9 @@
       "Movie",
       "TvSeries"
     ],
-    "version": "7",
+    "version": "8",
     "internalName": "SinemaIzle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/SinemaIzle.cs3",
     "name": "SinemaIzle"
   },
@@ -7166,10 +7166,10 @@
     "name": "Zdizi"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/zipfilmizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 192225,
+    "fileSize": 192718,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7178,9 +7178,9 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "8",
+    "version": "9",
     "internalName": "ZipFilmizle",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/ZipFilmizle.cs3",
     "name": "ZipFilmizle"
   },
@@ -7188,7 +7188,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 207274,
+    "fileSize": 207734,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7197,9 +7197,9 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "5",
+    "version": "6",
     "internalName": "DiziBak",
-    "description": "🔴 F0Rextasy 15.12.2026 Türkçe altyazılı yabancı dizi arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı yabancı dizi arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziBak.cs3",
     "name": "DiziBak"
   },
@@ -7368,10 +7368,10 @@
     "name": "FilmizleCH"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/filmmakinesi2.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 161383,
+    "fileSize": 193005,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7380,17 +7380,17 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "12",
+    "version": "13",
     "internalName": "FilmMakinesi2",
-    "description": "🆕 F0Rextasy 06.12.2026 FilmMakinesi2 — Türkçe dublaj/altyazılı film izle",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmMakinesi2.cs3",
     "name": "FilmMakinesi2"
   },
   {
-    "iconUrl": "https://bigbullapp.github.io/assets/icons/animexe.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 189565,
+    "fileSize": 199937,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -7399,32 +7399,11 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": "4",
+    "version": "6",
     "internalName": "Animexe",
-    "description": "🔴 F0Rextasy 14.12.2026 Türkçe altyazılı ve dublajlı anime arşivi.",
+    "description": "🔴 F0Rextasy 17.12.2026 Türkçe altyazılı ve dublajlı anime arşivi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Animexe.cs3",
     "name": "Animexe"
-  },
-  {
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 133151,
-    "status": "3",
-    "language": "tr",
-    "authors": [
-      "Wiojelt"
-    ],
-    "tvTypes": [
-      "Movie",
-      "AnimeMovie",
-      "Documentary"
-    ],
-    "version": "1",
-    "internalName": "PowerSinema",
-    "description": "🆕 Wiojelt 17.12.2026 Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/PowerSinema.cs3",
-    "name": "PowerSinema"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=%size%",
@@ -7446,6 +7425,27 @@
     "description": "🆕 lepotane 17.12.2026 ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/CizgiDizi.cs3",
     "name": "CizgiDizi"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "fileSize": 133151,
+    "status": "3",
+    "language": "tr",
+    "authors": [
+      "Wiojelt"
+    ],
+    "tvTypes": [
+      "Movie",
+      "AnimeMovie",
+      "Documentary"
+    ],
+    "version": "1",
+    "internalName": "PowerSinema",
+    "description": "🆕 Wiojelt 17.12.2026 Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/PowerSinema.cs3",
+    "name": "PowerSinema"
   },
   {
     "iconUrl": "",
