@@ -104,22 +104,24 @@
     "name": "AltiYuzAltmisAltiFilmIzle"
   },
   {
-    "iconUrl": "https://anm.cx/favicon.ico",
+    "iconUrl": "https://animecix.tv/favicon.ico",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 27403,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 29429,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "keyiflerolsun",
+      "inatchii",
+      "JustRelaxable"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": "4",
+    "version": "21",
     "internalName": "AnimeciX",
-    "description": "🔴 lepotane 26.12.2026 AnimeciX - Türkçe altyazılı anime keşif ve izleme platformu.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/AnimeciX.cs3",
+    "description": "🔴 patr0nq 26.12.2026 AnimeciX, animeleri keşfedebileceğiniz ve animeler hakkında her şeyi öğrenebileceğiniz bir paylaşım platformudur.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/AnimeciX.cs3",
     "name": "AnimeciX"
   },
   {
@@ -145,20 +147,20 @@
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 31969,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 16594,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "patr0n"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": "6",
+    "version": "1",
     "internalName": "AsyaAnimeleri",
-    "description": "🔴 lepotane 26.12.2026 Asya Animeleri - Donghua ve Türkçe altyazılı anime izleme sitesi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/AsyaAnimeleri.cs3",
+    "description": "🔴 patr0nq 26.12.2026 Asya Animeleri - Anime izle, Donghua izle, Türkçe Altyazılı Anime izle.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/AsyaAnimeleri.cs3",
     "name": "AsyaAnimeleri"
   },
   {
@@ -515,50 +517,49 @@
     "name": "Dizilla"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.dizimom.surf&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizimom.plus&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/blackhope01/cloudstream-plugins",
-    "fileSize": 26748,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 37107,
     "status": "1",
     "language": "tr",
     "authors": [
-      "blackhope01"
+      "keyiflerolsun"
     ],
     "tvTypes": [
-      "Movie",
       "TvSeries"
     ],
-    "version": "4",
+    "version": "58",
     "internalName": "DiziMom",
-    "description": "🔴 blackhope01 26.12.2026 Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/blackhope01/DiziMom.cs3",
+    "description": "🔴 patr0nq 26.12.2026 Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/DiziMom.cs3",
     "name": "DiziMom"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal2142.com&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 39626,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 265230,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "TvSeries",
       "Movie"
     ],
-    "version": "15",
+    "version": "45",
     "internalName": "DiziPal",
-    "description": "🔴 lepotane 26.12.2026 DiziPal - Güncel adres üzerinden yabancı dizi ve filmler.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/DiziPal.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziPal.cs3",
     "name": "DiziPal"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal2036.com&sz=%size%",
+    "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/patr0nq/patr0n-cs",
-    "fileSize": 23331,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 26488,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -569,7 +570,7 @@
       "TvSeries",
       "Movie"
     ],
-    "version": "43",
+    "version": "91",
     "internalName": "DiziPalOriginal",
     "description": "🔴 patr0nq 26.12.2026 en yeni dizileri güvenli ve hızlı şekilde sunar.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/DiziPalOriginal.cs3",
@@ -598,22 +599,22 @@
     "name": "DiziRella"
   },
   {
-    "iconUrl": "https://cdn.diziyou.one/wp-content/uploads/2020/04/diziyou-favicon.png",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 20415,
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 39173,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "manitux"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "11",
+    "version": "9",
     "internalName": "DiziYou",
-    "description": "🔴 lepotane 26.12.2026 DiziYou - Kaliteli Türkçe dublaj ve altyazılı yabancı dizi izleme sitesi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/DiziYou.cs3",
+    "description": "🔴 manitux-app 26.12.2026 Diziyou arşivindeki kült ve güncel yabancı dizileri, yerli yapımları 1080p HD izle. Türkçe dublaj, Türkçe ve İngilizce altyazılı olarak izlemeye başla!",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/manitux-app/DiziYou.cs3",
     "name": "DiziYou"
   },
   {
@@ -639,42 +640,42 @@
     "name": "FilmIzzle"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.filmmakinesi.to&sz=%size%",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/blackhope01/cloudstream-plugins",
-    "fileSize": 35734,
-    "status": "1",
-    "language": "tr",
-    "authors": [
-      "blackhope01"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": "2",
-    "internalName": "FilmMakinesi",
-    "description": "🔴 blackhope01 26.12.2026 Film Makinesi ile en yeni ve güncel filmleri Full HD kalite farkı ile izleyebilirsiniz. Film izle denildiğinde akla gelen en kaliteli film sitesi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/blackhope01/FilmMakinesi.cs3",
-    "name": "FilmMakinesi"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=filmmodu.one",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=filmmakinesi.to",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 26928,
+    "fileSize": 57500,
     "status": "1",
     "language": "tr",
     "authors": [
       "MRC"
     ],
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "version": "8",
+    "internalName": "FilmMakinesi",
+    "description": "🔴 lepotane 26.12.2026 FilmMakinesi - En yeni 1080p Full HD film izleme sitesi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/FilmMakinesi.cs3",
+    "name": "FilmMakinesi"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 233379,
+    "status": "1",
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": "19",
     "internalName": "FilmModu",
-    "description": "🔴 lepotane 26.12.2026 FilmModu - 1080p Full HD film izleme keyfi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/FilmModu.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FilmModu.cs3",
     "name": "FilmModu"
   },
   {
@@ -700,104 +701,102 @@
     "name": "FlixNetwork"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilm.us&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/patr0nq/patr0n-cs",
-    "fileSize": 19771,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 248293,
     "status": "1",
     "language": "tr",
     "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": "22",
+    "internalName": "FullHDFilm",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/FullHDFilm.cs3",
+    "name": "FullHDFilm"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 57702,
+    "status": "3",
+    "language": "tr",
+    "authors": [
+      "manitux"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": "13",
+    "internalName": "FullHDFilmizlesene",
+    "description": "🔴 manitux-app 26.12.2026 Fullhdfilmizlesene, güncel yabancı filmler ve yerli Türk yapımlarını tek platformda sunan, Türkiye'nin en popüler ve geniş film arşivine sahip film izleme sitesidir.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/manitux-app/FullHDFilmizlesene.cs3",
+    "name": "FullHDFilmizlesene"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 32564,
+    "status": "1",
+    "language": "tr",
+    "authors": [
+      "hexated",
       "keyiflerolsun"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": "35",
-    "internalName": "FullHDFilm",
-    "description": "🔴 patr0nq 26.12.2026 Fullhdfilm ile en yeni vizyon filmler Full HD ve kesintisiz film sizlerle. Özgün film arşivimizle en üstün kaliteli film izle keyfini sunuyoruz.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/FullHDFilm.cs3",
-    "name": "FullHDFilm"
-  },
-  {
-    "iconUrl": "https://www.fullhdfilmizlesene.now/favicon.ico",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 29293,
-    "status": "1",
-    "language": "tr",
-    "authors": [
-      "MRC"
-    ],
-    "tvTypes": [
-      "Movie"
-    ],
-    "version": "7",
-    "internalName": "FullHDFilmizlesene",
-    "description": "🔴 lepotane 26.12.2026 FullHDFilmizlesene - Türkçe dublaj ve altyazılı Full HD film arşivi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/FullHDFilmizlesene.cs3",
-    "name": "FullHDFilmizlesene"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hdfilmcehennemi.nl",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 64030,
-    "status": "1",
-    "language": "tr",
-    "authors": [
-      "MRC"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": "11",
+    "version": "48",
     "internalName": "HDFilmCehennemi",
-    "description": "🔴 lepotane 26.12.2026 HDFilmCehennemi - HD film ve dizi izleme (19 dogrulanmis kategori HTML'inden beslenir).",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/HDFilmCehennemi.cs3",
+    "description": "🔴 patr0nq 26.12.2026 Türkiye'nin en hızlı hd film izleme sitesi",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/HDFilmCehennemi.cs3",
     "name": "HDFilmCehennemi"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=hdfilmdelisi.one",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 41319,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 246106,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": "18",
+    "version": "19",
     "internalName": "HDFilmDelisi",
-    "description": "🔴 lepotane 26.12.2026 HDFilmDelisi - Türkçe dublaj ve altyazılı HD filmler ve diziler.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/HDFilmDelisi.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/HDFilmDelisi.cs3",
     "name": "HDFilmDelisi"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmizle.best&sz=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 119659,
-    "status": "3",
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 246236,
+    "status": "1",
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "TvSeries",
-      "Anime",
-      "Documentary"
+      "TvSeries"
     ],
-    "version": "1",
+    "version": "16",
     "internalName": "HDFilmizleBest",
-    "description": "🔴 Wiojelt 26.12.2026 H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/HDFilmizleBest.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/HDFilmizleBest.cs3",
     "name": "HDFilmizleBest"
   },
   {
@@ -845,23 +844,22 @@
     "name": "HDFilmIzleVip"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=https://jetfilmizle.now&sz=%size%",
+    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=jetfilmizle.now",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/blackhope01/cloudstream-plugins",
-    "fileSize": 41722,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 18468,
     "status": "1",
     "language": "tr",
     "authors": [
-      "blackhope01"
+      "MRC"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "Movie"
     ],
-    "version": "1",
+    "version": "4",
     "internalName": "JetFilmizle",
-    "description": "🔴 blackhope01 26.12.2026 En yeni yerli ve yabancı yapımları Full HD kalitede film izle. Türkçe dublaj ve altyazı seçenekleriyle sunulan ödüllü sinema eserlerini JetFilmizle hızıyla keşfedin.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/blackhope01/JetFilmizle.cs3",
+    "description": "🔴 lepotane 26.12.2026 JetFilmizle - Hızlı ve yüksek kaliteli film izleme platformu.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/JetFilmizle.cs3",
     "name": "JetFilmizle"
   },
   {
@@ -1114,17 +1112,18 @@
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/patr0nq/patr0n-cs",
-    "fileSize": 14154,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 19516,
     "status": "1",
     "language": "tr",
     "authors": [
-      "keyiflerolsun"
+      "keyiflerolsun",
+      "patr0n"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": "17",
+    "version": "19",
     "internalName": "TRanimaci",
     "description": "🔴 patr0nq 26.12.2026 TRanimeci - Türkiye'nin Online Anime izleme sitesi.",
     "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/TRanimaci.cs3",
@@ -1231,63 +1230,63 @@
     "name": "Webteizle"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 63799,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 255492,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": "18",
-    "internalName": "YabanciDizi",
-    "description": "🔴 lepotane 26.12.2026 YabancıDizi - En yeni yabancı dizi ve filmler 1080p Türkçe altyazı ve dublaj.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/YabanciDizi.cs3",
-    "name": "YabanciDizi"
+    "version": "28",
+    "internalName": "Yabancidizi",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Yabancidizi.cs3",
+    "name": "Yabancidizi"
   },
   {
-    "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rectvapk.cc&size=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
-    "fileSize": 71232,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 246102,
     "status": "1",
     "language": "tr",
     "authors": [
-      "Eagle"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie",
-      "Live",
       "TvSeries"
     ],
-    "version": "43",
-    "internalName": "RecTV",
-    "description": "🔴 aytzey 26.12.2026 RecTV,Türkiye’deki en popüler Çevrimiçi Medya Akış platformlarından biridir. Filmlerin, Canlı Sporların, Web Dizilerinin ve çok daha fazlasının keyfini ücretsiz çıkarın.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/aytzey/RecTV.cs3",
-    "name": "RecTV"
+    "version": "14",
+    "internalName": "Rectv",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Rectv.cs3",
+    "name": "Rectv"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yesilcamtv.com.tr",
+    "iconUrl": "https://yesilcamtv.com.tr/wp-content/themes/filmplus/fav.ico",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 19214,
-    "status": "1",
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 47192,
+    "status": "3",
     "language": "tr",
     "authors": [
-      "MRC"
+      "manitux"
     ],
     "tvTypes": [
       "Movie"
     ],
-    "version": "4",
-    "internalName": "YesilCamTv",
-    "description": "🔴 lepotane 26.12.2026 Yeşilçam TV - Unutulmaz Yeşilçam klasikleri arşivi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/YesilCamTv.cs3",
-    "name": "YesilCamTv"
+    "version": "5",
+    "internalName": "YesilcamTV",
+    "description": "🔴 manitux-app 26.12.2026 YESILCAM TV",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/manitux-app/YesilcamTV.cs3",
+    "name": "YesilcamTV"
   },
   {
     "iconUrl": "https://cinecat.eu/android-chrome-192x192.png?v=3",
@@ -1945,44 +1944,44 @@
     "name": "SetFilm"
   },
   {
-    "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webdramaturkey.org/&size=40",
+    "iconUrl": "https://webdramaturkey2.com/public/static/favicon.webp",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
-    "fileSize": 55103,
-    "status": "1",
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 58639,
+    "status": "3",
     "language": "tr",
     "authors": [
-      "kraptor",
-      "kerimmkirac",
-      "ByAyzen"
+      "manitux"
     ],
     "tvTypes": [
-      "AsianDrama"
+      "Movie",
+      "TvSeries",
+      "Anime"
     ],
-    "version": "40",
+    "version": "5",
     "internalName": "WebDramaTurkey",
-    "description": "🔴 aytzey 26.12.2026 Web Drama Turkey - Kore, Çin, Japon Dizileri, Filmleri ve Animeler",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/aytzey/WebDramaTurkey.cs3",
+    "description": "🔴 manitux-app 26.12.2026 Kore dizisi izle, çin dizisi izle, japon dizisi izle, kore dizileri izle, kore filmleri, asya dizileri, çin filmleri, japon filmleri, bl dizi izle, asya dizisi izle, web drama izle.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/manitux-app/WebDramaTurkey.cs3",
     "name": "WebDramaTurkey"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.com&sz=%size%",
+    "iconUrl": "https://selcukflix.com/assets/favicon/favicon-32x32.png?v=4",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 85721,
-    "status": "1",
+    "repositoryUrl": "https://github.com/manitux-app/cs-plugins",
+    "fileSize": 66617,
+    "status": "3",
     "language": "tr",
     "authors": [
-      "MRC"
+      "manitux"
     ],
     "tvTypes": [
       "Movie",
       "TvSeries"
     ],
-    "version": "9",
+    "version": "5",
     "internalName": "SelcukFlix",
-    "description": "🔴 lepotane 26.12.2026 SelçukFlix - En yeni ve popüler yerli/yabancı dizi ve filmler.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/SelcukFlix.cs3",
+    "description": "🔴 manitux-app 26.12.2026 Selcukflix'te her türden en yeni ve en popüler dizi ve filmleri izlemenin keyfini çıkarın. Aksiyondan romantiğe, bilim kurgudan dramaya, geniş kütüphanemizde herkes için bir şey var.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/manitux-app/SelcukFlix.cs3",
     "name": "SelcukFlix"
   },
   {
@@ -2145,22 +2144,22 @@
     "name": "InatBox"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=koreanturk.com&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/patr0nq/patr0n-cs",
-    "fileSize": 13072,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 240603,
     "status": "1",
     "language": "tr",
     "authors": [
-      "keyiflerolsun"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": "7",
+    "version": "20",
     "internalName": "KoreanTurk",
-    "description": "🔴 patr0nq 26.12.2026 Güney Kore sevdalılarının vazgeçemediği ve Türkiye'nin en çok ziyaret edilen Güney Kore Portalı; Koreantürk'e hoşgeldiniz!",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/KoreanTurk.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/KoreanTurk.cs3",
     "name": "KoreanTurk"
   },
   {
@@ -2404,23 +2403,22 @@
     "name": "AnimeYTX"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 52388,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 253302,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Movie",
-      "TvSeries"
+      "AsianDrama"
     ],
-    "version": "8",
+    "version": "27",
     "internalName": "AsyaWatch",
-    "description": "🔴 lepotane 26.12.2026 AsyaWatch - Türkçe dublaj ve altyazılı film ve dizi izleme platformu.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/AsyaWatch.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe altyazılı Kore ve Asya dizileri arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/AsyaWatch.cs3",
     "name": "AsyaWatch"
   },
   {
@@ -2463,22 +2461,23 @@
     "name": "DiziLife"
   },
   {
-    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1581.com&size=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 61600,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 244243,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "TvSeries"
+      "TvSeries",
+      "Movie"
     ],
-    "version": "18",
+    "version": "4",
     "internalName": "DiziPalOrijinal",
-    "description": "🔴 lepotane 26.12.2026 DiziPal Orijinal - Güncel dizi ve film arşivi.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/DiziPalOrijinal.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziPalOrijinal.cs3",
     "name": "DiziPalOrijinal"
   },
   {
@@ -2523,20 +2522,20 @@
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://dramadizilerim.com&sz=%size%",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/blackhope01/cloudstream-plugins",
-    "fileSize": 32980,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 45041,
     "status": "1",
     "language": "tr",
     "authors": [
-      "blackhope01"
+      "MRC"
     ],
     "tvTypes": [
       "TvSeries"
     ],
-    "version": "3",
+    "version": "5",
     "internalName": "DramaDizilerim",
-    "description": "🔴 blackhope01 26.12.2026 En popüler NetShort, DramaBox, ReelShort ve FreeReels kısa dizilerini Türkçe dublaj ve altyazı seçenekleriyle Full HD kalitede ücretsiz ve reklamsız izleyin.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/blackhope01/DramaDizilerim.cs3",
+    "description": "🔴 lepotane 26.12.2026 DramaDizilerim - Türkçe dublaj ve altyazılı popüler kısa diziler Full HD.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/DramaDizilerim.cs3",
     "name": "DramaDizilerim"
   },
   {
@@ -2581,23 +2580,22 @@
     "name": "InatBoxBC"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.kanald.com.tr&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 18937,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 237041,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "TvSeries",
-      "Live"
+      "TvSeries"
     ],
-    "version": "3",
+    "version": "17",
     "internalName": "KanalD",
-    "description": "🔴 lepotane 26.12.2026 Kanal D - Diziler, programlar ve canlı yayın.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/KanalD.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Kanal D dizi ve program arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/KanalD.cs3",
     "name": "KanalD"
   },
   {
@@ -2662,22 +2660,22 @@
     "name": "Sinefy"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sinezy.to",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 42111,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 237930,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Movie"
     ],
-    "version": "9",
+    "version": "19",
     "internalName": "Sinezy",
-    "description": "🔴 lepotane 26.12.2026 Sinezy - HD film izleme platformu.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/Sinezy.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Sinezy.cs3",
     "name": "Sinezy"
   },
   {
@@ -2823,8 +2821,8 @@
   {
     "iconUrl": "https://raw.githubusercontent.com/GitLatte/temporarylists/refs/heads/main/img/powersinema.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/GitLatte/Sinetech",
-    "fileSize": 29254,
+    "repositoryUrl": "https://github.com/patr0nq/personal_cloudstream",
+    "fileSize": 38781,
     "status": "1",
     "language": "tr",
     "authors": [
@@ -2835,10 +2833,10 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": "5",
-    "internalName": "powerboard Sinema - Latte",
-    "description": "🔴 GitLatte 26.12.2026 powerboard`un sinema arşivi",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/GitLatte/powerboard Sinema - Latte.cs3",
+    "version": "10",
+    "internalName": "powerSinema",
+    "description": "🔴 patr0nq 26.12.2026 powerboard'un sinema arşivi",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/patr0nq/powerSinema.cs3",
     "name": "powerboard Sinema - Latte"
   },
   {
@@ -3265,24 +3263,22 @@
     "name": "OpenAnime"
   },
   {
-    "iconUrl": "https://seicode.net/favicon.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
-    "fileSize": 40339,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 235749,
     "status": "1",
     "language": "tr",
     "authors": [
-      "kraptor",
-      "ByAyzen",
-      "kerimmkirac"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": "26",
+    "version": "14",
     "internalName": "SeiCode",
-    "description": "🔴 aytzey 26.12.2026 Seicode ile en yeni animeler keşfedin!",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/aytzey/SeiCode.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/SeiCode.cs3",
     "name": "SeiCode"
   },
   {
@@ -3464,43 +3460,42 @@
     "name": "Atv"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizigom1.co&sz=%size%",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 46357,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 244774,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "TvSeries",
-      "Movie"
-    ],
-    "version": "19",
-    "internalName": "DiziGom",
-    "description": "🔴 lepotane 26.12.2026 DiziGom - Türkçe altyazılı yabancı, Kore ve popüler diziler.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/DiziGom.cs3",
-    "name": "DiziGom"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=diziwatch.app&sz=128",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 115657,
-    "status": "1",
-    "language": "tr",
-    "authors": [
-      "Wiojelt"
-    ],
-    "tvTypes": [
-      "Anime",
+      "Movie",
       "TvSeries"
     ],
-    "version": "12",
+    "version": "18",
+    "internalName": "Dizigom",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Dizigom.cs3",
+    "name": "Dizigom"
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 242804,
+    "status": "1",
+    "language": "tr",
+    "authors": [
+      "F0Rextasy"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": "13",
     "internalName": "DiziWatch",
-    "description": "🔴 Wiojelt 26.12.2026 DiziWatch · Anime ve Dizi sağlayıcısı",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/DiziWatch.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/DiziWatch.cs3",
     "name": "DiziWatch"
   },
   {
@@ -3899,24 +3894,22 @@
     "name": "CizgiPortal"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 112073,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 240130,
     "status": "1",
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": "3",
+    "version": "21",
     "internalName": "CizgiSite",
-    "description": "🔴 Wiojelt 26.12.2026 WioKids · cizgi.site Türkçe çizgi film kaynağı",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/CizgiSite.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe çizgi film ve çizgi dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/CizgiSite.cs3",
     "name": "CizgiSite"
   },
   {
@@ -3941,45 +3934,41 @@
     "name": "IzleOyna"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 118179,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 234349,
     "status": "1",
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": "3",
+    "version": "18",
     "internalName": "MinikaCocuk",
-    "description": "🔴 Wiojelt 26.12.2026 WioKids · Minika Çocuk resmî program ve video kataloğu",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/MinikaCocuk.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe çocuk çizgi filmleri.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/MinikaCocuk.cs3",
     "name": "MinikaCocuk"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=128",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "fileSize": 118163,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 230598,
     "status": "1",
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
-      "Cartoon",
-      "TvSeries",
-      "Movie"
+      "Cartoon"
     ],
-    "version": "3",
+    "version": "17",
     "internalName": "MinikaGO",
-    "description": "🔴 Wiojelt 26.12.2026 WioKids · Minika GO resmî program ve video kataloğu",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/MinikaGO.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe çocuk dizileri ve çizgi filmleri.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/MinikaGO.cs3",
     "name": "MinikaGO"
   },
   {
@@ -4091,22 +4080,22 @@
     "name": "1 TurkishCineStream"
   },
   {
-    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
-    "fileSize": 70244,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 247938,
     "status": "1",
     "language": "tr",
     "authors": [
-      "MRC"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "Anime"
     ],
-    "version": "5",
+    "version": "21",
     "internalName": "Anizm",
-    "description": "🔴 lepotane 26.12.2026 Anizm - Türkçe altyazılı anime izleme platformu.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/lepotane/Anizm.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe altyazılı anime arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/Anizm.cs3",
     "name": "Anizm"
   },
   {
@@ -4922,23 +4911,23 @@
     "name": "MicroDrama"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/minidiziizle.png",
+    "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/test",
-    "fileSize": 115324,
+    "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
+    "fileSize": 235203,
     "status": "1",
     "language": "tr",
     "authors": [
-      "Wiojelt"
+      "F0Rextasy"
     ],
     "tvTypes": [
       "AsianDrama",
       "TvSeries"
     ],
-    "version": "1",
+    "version": "11",
     "internalName": "MiniDiziIzle",
-    "description": "🔴 Wiojelt 26.12.2026 Mini Dizi İzle — Türkçe dublajlı ve altyazılı mini dizi platformu.",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/MiniDiziIzle.cs3",
+    "description": "🔴 F0Rextasy 26.12.2026 Türkçe dublaj ve altyazılı kısa dizi arşivi.",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/F0Rextasy/MiniDiziIzle.cs3",
     "name": "MiniDiziIzle"
   },
   {
@@ -6757,24 +6746,20 @@
     "name": "NetTV"
   },
   {
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+    "iconUrl": "",
     "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
+    "repositoryUrl": "",
     "fileSize": 133151,
-    "status": "3",
+    "status": "1",
     "language": "tr",
     "authors": [
       "Wiojelt"
     ],
-    "tvTypes": [
-      "Movie",
-      "AnimeMovie",
-      "Documentary"
-    ],
+    "tvTypes": [],
     "version": "1",
     "internalName": "PowerSinema",
-    "description": "🆕 Wiojelt 26.12.2026 Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
-    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/Wiojelt/PowerSinema.cs3",
+    "description": "🆕 MoOnCrOwN DePo 26.12.2026",
+    "url": "https://raw.githubusercontent.com/mooncrown04/depolar/main/plugins/MoOnCrOwN/PowerSinema.cs3",
     "name": "PowerSinema"
   },
   {
